@@ -1,0 +1,398 @@
+[
+  {
+    "company_name": "Aqua Star Usa",
+    "buyer_slug": "aqua-star-usa",
+    "shipments_12m": 254,
+    "total_shipments": 1952,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)",
+      "Bumi Menara Internusa",
+      "PT Bahari Makmur Sejati (BMS)",
+      "Bahari Makmur Sejati"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617",
+      "030626"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "aquastar.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [
+      "feedback@aquastar.com"
+    ],
+    "contact_pages": [
+      "https://www.aquastar.com/about-us/quality-commitment-sourcing-sustainability/",
+      "https://www.aquastar.com/about-us/",
+      "https://www.aquastar.com/about-us/company-history/"
+    ]
+  },
+  {
+    "company_name": "High Liner Foods",
+    "buyer_slug": "high-liner-foods",
+    "shipments_12m": 225,
+    "total_shipments": 1226,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)",
+      "Bumi Menara Internusa"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617",
+      "030626"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "highliner.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [
+      "feedback@highliner.com",
+      "section0-hero@2x.png"
+    ],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Lawrence Wholesale",
+    "buyer_slug": "lawrence-wholesale",
+    "shipments_12m": 141,
+    "total_shipments": 325,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)",
+      "Bumi Menara Internusa"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617",
+      "030626"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "lawrencewholesale.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [
+      "hello@lwllc.com"
+    ],
+    "contact_pages": [
+      "https://lwllc.com/about/",
+      "https://lwllc.com/contact-us/"
+    ]
+  },
+  {
+    "company_name": "Eastern Fish",
+    "buyer_slug": "eastern-fish",
+    "shipments_12m": 128,
+    "total_shipments": 1190,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)",
+      "PT Bahari Makmur Sejati (BMS)",
+      "Bahari Makmur Sejati"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "easternfish.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [
+      "seafood@easternfish.com"
+    ],
+    "contact_pages": [
+      "https://easternfish.com/environmental-leadership/",
+      "https://easternfish.com/contact-us/"
+    ]
+  },
+  {
+    "company_name": "Tb Fish Import",
+    "buyer_slug": "tb-fish-import",
+    "shipments_12m": 120,
+    "total_shipments": 1806,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)",
+      "Bumi Menara Internusa"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617",
+      "030626"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "tbfish.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Hanwa Steel Service Mexicana",
+    "buyer_slug": "hanwa-steel-service-mexicana",
+    "shipments_12m": 103,
+    "total_shipments": 513,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Hanwa American",
+    "buyer_slug": "hanwa-american",
+    "shipments_12m": 69,
+    "total_shipments": 1166,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Southwind Foods",
+    "buyer_slug": "southwind-foods",
+    "shipments_12m": 48,
+    "total_shipments": 2818,
+    "indonesian_suppliers": [
+      "PT Bahari Makmur Sejati (BMS)",
+      "Bahari Makmur Sejati"
+    ],
+    "hs_codes": [
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bahari-makmur-sejati",
+    "country": "United States",
+    "address": "",
+    "website": "southwindfish.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Censea",
+    "buyer_slug": "censea",
+    "shipments_12m": 24,
+    "total_shipments": 41,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "censea.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [
+      "hello@censea.com"
+    ],
+    "contact_pages": [
+      "https://censea.com/about-us",
+      "https://censea.com/contact",
+      "https://censea.com/blog/the-truth-about-frozen-seafood-myth-vs-fact"
+    ]
+  },
+  {
+    "company_name": "Federal Signal",
+    "buyer_slug": "federal-signal",
+    "shipments_12m": 21,
+    "total_shipments": 193,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "federalsignal.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [
+      "IHudson@federalsignal.com"
+    ],
+    "contact_pages": [
+      "https://www.federalsignal.com/leadership",
+      "https://federalsignal.com//6860826.hs-sites.com/contact-us"
+    ]
+  },
+  {
+    "company_name": "White Oak Commercial Finance",
+    "buyer_slug": "white-oak-commercial-finance",
+    "shipments_12m": 15,
+    "total_shipments": 640,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)",
+      "PT Bahari Makmur Sejati (BMS)",
+      "Bahari Makmur Sejati"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "whiteoakcommercialfinance.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Seattle Shrimp & Seafood",
+    "buyer_slug": "seattle-shrimp-seafood",
+    "shipments_12m": 14,
+    "total_shipments": 28,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "seattleshrimp.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": [
+      "https://seattleshrimp.com/page/about-us",
+      "https://seattleshrimp.com/page/contact-us"
+    ]
+  },
+  {
+    "company_name": "Monarch Trade",
+    "buyer_slug": "monarch-trade",
+    "shipments_12m": 13,
+    "total_shipments": 36,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "monarch-trade.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Seafood Management Serv",
+    "buyer_slug": "seafood-management-serv",
+    "shipments_12m": 13,
+    "total_shipments": 13,
+    "indonesian_suppliers": [
+      "PT Bahari Makmur Sejati (BMS)",
+      "Bahari Makmur Sejati"
+    ],
+    "hs_codes": [
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bahari-makmur-sejati",
+    "country": "United States",
+    "address": "",
+    "website": "seafoodmanagement.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Fisher King Seafoods",
+    "buyer_slug": "fisher-king-seafoods",
+    "shipments_12m": 12,
+    "total_shipments": 145,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "fisherkingseafoods.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [
+      "sales@fisherkingseafoods.com",
+      "john@fisherkingseafoods.com",
+      "duan@fisherkingseafoods.com"
+    ],
+    "contact_pages": [
+      "https://www.fisherkingseafoods.com/contact-us/"
+    ]
+  }
+]
