@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
 """
-Generates the self-contained Gocean Intelligence & Blasting Dashboard HTML.
-Embeds the latest data/buyers_dashboard.json so it functions both via HTTP server
-and offline via direct file:// double-click.
+Generates the pristine Light-Mode Gocean Intelligence & Blasting Console.
+Crafted under OpenDesign Craft & Anti-Slop Standards:
+- Clean, crisp, high-contrast light theme (zinc/slate canvas, zero dark mode slop).
+- Linear / Stripe Dashboard scaffold sidebar.
+- Border-delimited KPI strip.
+- Dense, readable data table with tabular figures.
+- Slide-over drawer for reviewing buyer intelligence & drafting pitches.
+- Zero emojis, zero em dashes, zero generic AI boilerplate.
 """
 
 import json
@@ -11,6 +16,7 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_FILE = BASE_DIR / "data" / "buyers_dashboard.json"
 OUTPUT_HTML = BASE_DIR / "dashboard.html"
+
 
 def generate():
     if not DATA_FILE.exists():
@@ -23,34 +29,19 @@ def generate():
     json_str = json.dumps(buyers_data, ensure_ascii=False)
 
     html_content = f'''<!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gocean Intelligence - US Seafood Buyer & Blasting Console</title>
+  <title>Gocean Export Intelligence - US Seafood Buyer & Blasting Console</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {{
-      darkMode: 'class',
       theme: {{
         extend: {{
-          colors: {{
-            brand: {{
-              50: '#f0fdf4',
-              100: '#dcfce7',
-              500: '#22c55e',
-              600: '#16a34a',
-              700: '#15803d',
-            }},
-            ocean: {{
-              50: '#f0f9ff',
-              500: '#0ea5e9',
-              600: '#0284c7',
-              900: '#0c4a6e',
-            }},
-            darkbg: '#090d16',
-            cardbg: '#0f172a',
-            borderbg: '#1e293b'
+          fontFamily: {{
+            sans: ['-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', '"Helvetica Neue"', 'Arial', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace']
           }}
         }}
       }}
@@ -59,265 +50,386 @@ def generate():
   <style>
     body {{
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background-color: #090d16;
-      color: #f1f5f9;
+      background-color: #f8fafc;
+      color: #0f172a;
     }}
-    /* Custom scrollbar */
+    /* Custom refined scrollbar */
     ::-webkit-scrollbar {{
-      width: 6px;
-      height: 6px;
+      width: 5px;
+      height: 5px;
     }}
     ::-webkit-scrollbar-track {{
-      background: #090d16;
+      background: #f1f5f9;
     }}
     ::-webkit-scrollbar-thumb {{
-      background: #1e293b;
+      background: #cbd5e1;
       border-radius: 3px;
     }}
     ::-webkit-scrollbar-thumb:hover {{
-      background: #334155;
+      background: #94a3b8;
+    }}
+    .tabular-nums {{
+      font-variant-numeric: tabular-nums;
     }}
   </style>
 </head>
-<body class="min-h-screen flex flex-col antialiased selection:bg-brand-500 selection:text-white">
+<body class="h-screen flex overflow-hidden bg-slate-50 text-slate-900 antialiased selection:bg-slate-900 selection:text-white">
 
-  <!-- TOP NAV -->
-  <header class="border-b border-slate-800 bg-slate-950/80 backdrop-blur sticky top-0 z-30">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <div class="flex items-center space-x-3">
-        <div class="w-9 h-9 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 font-bold text-lg">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
-          </svg>
+  <!-- ========================================================================= -->
+  <!-- LEFT SCAFFOLD SIDEBAR (Linear / Stripe Standard) -->
+  <!-- ========================================================================= -->
+  <aside class="w-64 bg-white border-r border-slate-200 flex flex-col flex-shrink-0 z-30 select-none">
+    
+    <!-- Workspace Brand Header -->
+    <div class="h-14 px-4 flex items-center justify-between border-b border-slate-200/80">
+      <div class="flex items-center space-x-2.5">
+        <div class="w-7 h-7 rounded bg-slate-950 flex items-center justify-center text-white font-semibold text-xs tracking-wider shadow-sm">
+          GO
         </div>
         <div>
-          <div class="flex items-center space-x-2">
-            <h1 class="text-base font-semibold text-white tracking-tight">Gocean Export Intelligence</h1>
-            <span class="text-xs px-2 py-0.5 rounded-full font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">US Customs ACE</span>
-          </div>
-          <p class="text-xs text-slate-400">Targeting US Seafood Importers & Cold Outreach Pipeline</p>
+          <div class="text-xs font-semibold text-slate-900 tracking-tight leading-none">Gocean Export</div>
+          <div class="text-[10px] text-slate-500 mt-0.5">Seafood Trade Desk</div>
         </div>
+      </div>
+      <span class="text-[10px] px-1.5 py-0.5 rounded font-mono font-medium bg-slate-100 text-slate-600 border border-slate-200">v2.4</span>
+    </div>
+
+    <!-- Navigation & Segment Filters -->
+    <div class="flex-1 py-4 px-3 space-y-6 overflow-y-auto">
+      
+      <!-- Primary Status Segment -->
+      <div>
+        <div class="px-2 text-[10px] font-semibold uppercase tracking-wider text-slate-400">Pipeline Triage</div>
+        <nav class="mt-2 space-y-0.5">
+          <button onclick="setFilterTab('all')" id="tab-all" class="w-full flex items-center justify-between px-2.5 py-2 text-xs font-medium rounded text-slate-900 bg-slate-100 transition">
+            <span class="flex items-center space-x-2">
+              <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h7"/></svg>
+              <span>All Importers</span>
+            </span>
+            <span id="count-all" class="text-[11px] font-mono text-slate-500 tabular-nums">0</span>
+          </button>
+
+          <button onclick="setFilterTab('ready')" id="tab-ready" class="w-full flex items-center justify-between px-2.5 py-2 text-xs font-medium rounded text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition">
+            <span class="flex items-center space-x-2">
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+              <span>Ready to Blast</span>
+            </span>
+            <span id="count-ready" class="text-[11px] font-mono px-1.5 py-0.2 rounded bg-emerald-50 text-emerald-700 font-semibold border border-emerald-200/60 tabular-nums">0</span>
+          </button>
+
+          <button onclick="setFilterTab('blasted')" id="tab-blasted" class="w-full flex items-center justify-between px-2.5 py-2 text-xs font-medium rounded text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition">
+            <span class="flex items-center space-x-2">
+              <span class="w-2 h-2 rounded-full bg-sky-500"></span>
+              <span>Blasted / Sent</span>
+            </span>
+            <span id="count-blasted" class="text-[11px] font-mono px-1.5 py-0.2 rounded bg-sky-50 text-sky-700 font-medium border border-sky-200/60 tabular-nums">0</span>
+          </button>
+
+          <button onclick="setFilterTab('replied')" id="tab-replied" class="w-full flex items-center justify-between px-2.5 py-2 text-xs font-medium rounded text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition">
+            <span class="flex items-center space-x-2">
+              <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+              <span>Replied / Warm</span>
+            </span>
+            <span id="count-replied" class="text-[11px] font-mono px-1.5 py-0.2 rounded bg-amber-50 text-amber-800 font-semibold border border-amber-200/60 tabular-nums">0</span>
+          </button>
+
+          <button onclick="setFilterTab('need_enrichment')" id="tab-need_enrichment" class="w-full flex items-center justify-between px-2.5 py-2 text-xs font-medium rounded text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition">
+            <span class="flex items-center space-x-2">
+              <span class="w-2 h-2 rounded-full bg-slate-300"></span>
+              <span>Need Enrichment</span>
+            </span>
+            <span id="count-need_enrichment" class="text-[11px] font-mono text-slate-400 tabular-nums">0</span>
+          </button>
+        </nav>
+      </div>
+
+      <!-- Commodity Scope -->
+      <div>
+        <div class="px-2 text-[10px] font-semibold uppercase tracking-wider text-slate-400">Target Commodities</div>
+        <div class="mt-2 space-y-1.5 text-xs">
+          <div class="p-2.5 rounded border border-slate-200 bg-white shadow-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[10px] font-semibold text-slate-500">HS 0306.17</span>
+              <span class="text-[10px] px-1.5 py-0.2 rounded bg-slate-100 text-slate-600 font-medium">Frozen IQF</span>
+            </div>
+            <div class="text-[11px] font-medium text-slate-800 mt-1">Shrimp & Prawns (Vannamei)</div>
+          </div>
+
+          <div class="p-2.5 rounded border border-slate-200 bg-white shadow-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[10px] font-semibold text-slate-500">HS 0307.52</span>
+              <span class="text-[10px] px-1.5 py-0.2 rounded bg-slate-100 text-slate-600 font-medium">Block / Clean</span>
+            </div>
+            <div class="text-[11px] font-medium text-slate-800 mt-1">Cephalopods (Octopus & Squid)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Customs Source Attribution -->
+      <div class="p-2.5 rounded border border-slate-200 bg-slate-50 text-[11px] text-slate-600 space-y-1">
+        <div class="font-medium text-slate-900">Customs Intelligence Source:</div>
+        <div>US Customs and Border Protection Sea Cargo Manifests (ACE Bill of Lading via ImportYeti).</div>
+      </div>
+
+    </div>
+
+    <!-- Sidebar Footer -->
+    <div class="p-3 border-t border-slate-200 bg-slate-50 flex items-center justify-between text-xs text-slate-600">
+      <div class="flex items-center space-x-2">
+        <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+        <span class="font-medium text-slate-700 text-[11px]">Database Synchronized</span>
+      </div>
+      <button onclick="syncData()" title="Sync data with server" class="p-1 hover:text-slate-900 text-slate-500 rounded transition">
+        <svg id="sync-spinner" class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ========================================================================= -->
+  <!-- MAIN WORKSPACE VIEWPORT -->
+  <!-- ========================================================================= -->
+  <div class="flex-1 flex flex-col min-w-0 overflow-hidden bg-slate-50">
+    
+    <!-- Top Action Bar -->
+    <header class="h-14 bg-white border-b border-slate-200 px-6 flex items-center justify-between flex-shrink-0 z-10">
+      <div class="flex items-center space-x-3">
+        <h2 class="text-sm font-semibold text-slate-900">Buyer Outbound Management</h2>
+        <span class="text-slate-300">/</span>
+        <span id="active-tab-label" class="text-xs text-slate-500 font-medium">All Importers</span>
       </div>
 
       <div class="flex items-center space-x-3">
-        <button id="btn-export-csv" onclick="exportFilteredCSV()" class="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-md text-xs font-medium text-slate-300 bg-slate-800/80 hover:bg-slate-700 border border-slate-700 transition">
-          <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
-          </svg>
-          <span>Export CSV</span>
-        </button>
-        <button id="btn-sync" onclick="syncData()" class="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-md text-xs font-medium text-emerald-400 bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-500/20 transition">
-          <svg id="sync-spinner" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
-          </svg>
-          <span>Refresh</span>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- MAIN CONTAINER -->
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex-1 w-full space-y-6">
-
-    <!-- KPI STATS CARDS -->
-    <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
-        <div class="text-xs font-medium text-slate-400 uppercase tracking-wider">Total Leads Indexed</div>
-        <div class="mt-2 flex items-baseline space-x-2">
-          <span id="stat-total" class="text-2xl font-bold text-white">0</span>
-          <span class="text-xs text-slate-500">Importers</span>
-        </div>
-        <div class="mt-1 text-[11px] text-slate-500">US Customs Sea Manifests</div>
-      </div>
-
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4 relative overflow-hidden">
-        <div class="absolute top-0 right-0 w-2 h-full bg-emerald-500"></div>
-        <div class="text-xs font-medium text-emerald-400 uppercase tracking-wider">Ready to Blast</div>
-        <div class="mt-2 flex items-baseline space-x-2">
-          <span id="stat-ready" class="text-2xl font-bold text-emerald-400">0</span>
-          <span class="text-xs text-emerald-500/80">Verified</span>
-        </div>
-        <div class="mt-1 text-[11px] text-slate-500">MX Active & Valid Emails</div>
-      </div>
-
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4 relative overflow-hidden">
-        <div class="absolute top-0 right-0 w-2 h-full bg-sky-500"></div>
-        <div class="text-xs font-medium text-sky-400 uppercase tracking-wider">Blasted / Sent</div>
-        <div class="mt-2 flex items-baseline space-x-2">
-          <span id="stat-blasted" class="text-2xl font-bold text-sky-400">0</span>
-          <span class="text-xs text-sky-500/80">Outreach</span>
-        </div>
-        <div class="mt-1 text-[11px] text-slate-500">Pitches dispatched</div>
-      </div>
-
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4 relative overflow-hidden">
-        <div class="absolute top-0 right-0 w-2 h-full bg-amber-500"></div>
-        <div class="text-xs font-medium text-amber-400 uppercase tracking-wider">Replied / Warm</div>
-        <div class="mt-2 flex items-baseline space-x-2">
-          <span id="stat-replied" class="text-2xl font-bold text-amber-400">0</span>
-          <span id="stat-rate" class="text-xs text-amber-500/80">50% Rate</span>
-        </div>
-        <div class="mt-1 text-[11px] text-slate-500">Interested in pricing</div>
-      </div>
-
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4 col-span-2 md:col-span-1">
-        <div class="text-xs font-medium text-slate-400 uppercase tracking-wider">12M FCL Volume</div>
-        <div class="mt-2 flex items-baseline space-x-2">
-          <span id="stat-fcl" class="text-2xl font-bold text-white">0</span>
-          <span class="text-xs text-slate-500">Containers</span>
-        </div>
-        <div class="mt-1 text-[11px] text-slate-500">Annual market demand</div>
-      </div>
-    </div>
-
-    <!-- CONTROLS & TABS -->
-    <div class="bg-slate-900 border border-slate-800 rounded-xl p-4 space-y-4">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <!-- Status Tabs -->
-        <div class="flex flex-wrap gap-1.5 p-1 bg-slate-950 rounded-lg border border-slate-800/80 text-xs">
-          <button onclick="setFilterTab('all')" id="tab-all" class="px-3 py-1.5 rounded-md font-medium text-white bg-slate-800 transition">
-            All Buyers (<span id="count-all">0</span>)
-          </button>
-          <button onclick="setFilterTab('ready')" id="tab-ready" class="px-3 py-1.5 rounded-md font-medium text-slate-400 hover:text-white transition">
-            Ready to Blast (<span id="count-ready">0</span>)
-          </button>
-          <button onclick="setFilterTab('blasted')" id="tab-blasted" class="px-3 py-1.5 rounded-md font-medium text-slate-400 hover:text-white transition">
-            Blasted (<span id="count-blasted">0</span>)
-          </button>
-          <button onclick="setFilterTab('replied')" id="tab-replied" class="px-3 py-1.5 rounded-md font-medium text-slate-400 hover:text-white transition">
-            Replied (<span id="count-replied">0</span>)
-          </button>
-          <button onclick="setFilterTab('need_enrichment')" id="tab-need_enrichment" class="px-3 py-1.5 rounded-md font-medium text-slate-400 hover:text-white transition">
-            Need Enrichment (<span id="count-need_enrichment">0</span>)
-          </button>
-        </div>
-
-        <!-- Search Bar -->
-        <div class="relative w-full sm:w-72">
-          <input type="text" id="search-input" oninput="applyFilters()" placeholder="Search company, supplier, state..." 
-                 class="w-full bg-slate-950 border border-slate-800 rounded-lg pl-9 pr-3 py-1.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-emerald-500 transition">
-          <svg class="w-4 h-4 text-slate-500 absolute left-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <!-- Search Input -->
+        <div class="relative w-72">
+          <input type="text" id="search-input" oninput="applyFilters()" placeholder="Filter company, supplier, state..." 
+                 class="w-full bg-slate-50 border border-slate-200 rounded-md pl-8 pr-3 py-1.5 text-xs text-slate-900 placeholder-slate-400 focus:outline-none focus:border-slate-400 focus:bg-white transition">
+          <svg class="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
           </svg>
         </div>
-      </div>
-    </div>
 
-    <!-- TABLE VIEW -->
-    <div class="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden shadow-sm">
-      <div class="overflow-x-auto">
-        <table class="w-full text-left text-xs text-slate-300">
-          <thead class="bg-slate-950/70 border-b border-slate-800 text-[11px] text-slate-400 uppercase tracking-wider">
-            <tr>
-              <th scope="col" class="py-3.5 px-4 font-semibold">Company / Importer</th>
-              <th scope="col" class="py-3.5 px-4 font-semibold">Contact Email & Verification</th>
-              <th scope="col" class="py-3.5 px-4 font-semibold">12M FCL Volume</th>
-              <th scope="col" class="py-3.5 px-4 font-semibold">Existing Indonesian Suppliers</th>
-              <th scope="col" class="py-3.5 px-4 font-semibold">Status</th>
-              <th scope="col" class="py-3.5 px-4 font-semibold text-right">Actions</th>
-            </tr>
-          </thead>
-          <tbody id="buyers-table-body" class="divide-y divide-slate-800/60 font-normal">
-            <!-- Rendered by JS -->
-          </tbody>
-        </table>
-      </div>
-
-      <!-- Empty State -->
-      <div id="empty-state" class="hidden py-12 text-center text-slate-400">
-        <svg class="mx-auto h-8 w-8 text-slate-600 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
-        </svg>
-        <p class="text-xs font-medium">No seafood buyers match the current filter criteria.</p>
-      </div>
-    </div>
-
-  </main>
-
-  <!-- COLD EMAIL GENERATOR MODAL -->
-  <div id="email-modal" class="hidden fixed inset-0 z-50 overflow-y-auto bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-slate-900 border border-slate-800 rounded-xl max-w-2xl w-full p-6 space-y-4 shadow-2xl relative">
-      <div class="flex items-center justify-between pb-3 border-b border-slate-800">
-        <div>
-          <h3 class="text-base font-semibold text-white flex items-center space-x-2">
-            <span>Direct Sourcing Pitch</span>
-            <span id="modal-target-company" class="text-xs px-2 py-0.5 rounded bg-slate-800 text-emerald-400 font-mono">Company</span>
-          </h3>
-          <p class="text-xs text-slate-400">Automated B2B Cold Email Tailored to Indonesian Seafood Import History</p>
-        </div>
-        <button onclick="closeEmailModal()" class="text-slate-400 hover:text-white transition">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-          </svg>
+        <!-- Export CSV Button -->
+        <button onclick="exportFilteredCSV()" class="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-md text-xs font-medium text-slate-700 bg-white hover:bg-slate-50 border border-slate-200 shadow-xs transition">
+          <svg class="w-3.5 h-3.5 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+          <span>Export CSV</span>
         </button>
       </div>
+    </header>
 
-      <!-- Buyer Fast Facts -->
-      <div class="grid grid-cols-3 gap-2 p-3 bg-slate-950 rounded-lg text-xs border border-slate-800">
-        <div>
-          <span class="text-slate-500 block text-[10px] uppercase">Recipient Email</span>
-          <span id="modal-email" class="font-mono text-emerald-400 font-medium">email@domain.com</span>
-        </div>
-        <div>
-          <span class="text-slate-500 block text-[10px] uppercase">12M Import Volume</span>
-          <span id="modal-fcl" class="text-white font-medium">0 FCL Containers</span>
-        </div>
-        <div>
-          <span class="text-slate-500 block text-[10px] uppercase">Supplier History</span>
-          <span id="modal-suppliers" class="text-white font-medium truncate block">BMI / BMS</span>
+    <!-- Main Content Area -->
+    <div class="flex-1 overflow-y-auto p-6 space-y-5">
+
+      <!-- =================================================================== -->
+      <!-- BORDER-DELIMITED KPI STRIP (Stripe / Linear Craft) -->
+      <!-- =================================================================== -->
+      <div class="bg-white border border-slate-200 rounded-lg shadow-xs overflow-hidden">
+        <div class="grid grid-cols-2 md:grid-cols-5 divide-y md:divide-y-0 md:divide-x divide-slate-200">
+          
+          <div class="p-4">
+            <div class="text-[11px] font-medium text-slate-500 uppercase tracking-wider">Total Indexed</div>
+            <div class="mt-1 flex items-baseline space-x-1.5">
+              <span id="stat-total" class="text-2xl font-bold text-slate-900 tracking-tight tabular-nums">0</span>
+              <span class="text-xs text-slate-500 font-normal">importers</span>
+            </div>
+            <div class="text-[11px] text-slate-400 mt-0.5">Direct US Consignees</div>
+          </div>
+
+          <div class="p-4 bg-emerald-50/30">
+            <div class="text-[11px] font-medium text-emerald-800 uppercase tracking-wider">Ready to Blast</div>
+            <div class="mt-1 flex items-baseline space-x-1.5">
+              <span id="stat-ready" class="text-2xl font-bold text-emerald-700 tracking-tight tabular-nums">0</span>
+              <span class="text-xs text-emerald-700 font-medium">verified</span>
+            </div>
+            <div class="text-[11px] text-emerald-600 mt-0.5">MX Active & Verified Email</div>
+          </div>
+
+          <div class="p-4">
+            <div class="text-[11px] font-medium text-sky-800 uppercase tracking-wider">Blasted / Sent</div>
+            <div class="mt-1 flex items-baseline space-x-1.5">
+              <span id="stat-blasted" class="text-2xl font-bold text-sky-700 tracking-tight tabular-nums">0</span>
+              <span class="text-xs text-sky-700 font-medium">dispatched</span>
+            </div>
+            <div class="text-[11px] text-slate-400 mt-0.5">Cold pitch delivered</div>
+          </div>
+
+          <div class="p-4 bg-amber-50/30">
+            <div class="text-[11px] font-medium text-amber-800 uppercase tracking-wider">Replied / Warm</div>
+            <div class="mt-1 flex items-baseline space-x-1.5">
+              <span id="stat-replied" class="text-2xl font-bold text-amber-700 tracking-tight tabular-nums">0</span>
+              <span id="stat-rate" class="text-xs text-amber-700 font-medium">50% Rate</span>
+            </div>
+            <div class="text-[11px] text-amber-600 mt-0.5">Interested in FOB Surabaya</div>
+          </div>
+
+          <div class="p-4 col-span-2 md:col-span-1">
+            <div class="text-[11px] font-medium text-slate-500 uppercase tracking-wider">Annual FCL Volume</div>
+            <div class="mt-1 flex items-baseline space-x-1.5">
+              <span id="stat-fcl" class="text-2xl font-bold text-slate-900 tracking-tight tabular-nums">0</span>
+              <span class="text-xs text-slate-500 font-normal">containers</span>
+            </div>
+            <div class="text-[11px] text-slate-400 mt-0.5">Total demand tracked</div>
+          </div>
+
         </div>
       </div>
 
-      <!-- Subject Line -->
-      <div class="space-y-1">
-        <label class="text-xs font-medium text-slate-300">Subject Line</label>
-        <input type="text" id="modal-subject" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-emerald-500 font-mono">
-      </div>
-
-      <!-- Email Body -->
-      <div class="space-y-1">
-        <label class="text-xs font-medium text-slate-300">Email Pitch Body</label>
-        <textarea id="modal-body" rows="9" class="w-full bg-slate-950 border border-slate-800 rounded-lg p-3 text-xs text-slate-200 focus:outline-none focus:border-emerald-500 font-mono leading-relaxed"></textarea>
-      </div>
-
-      <!-- Actions -->
-      <div class="flex items-center justify-between pt-2">
-        <div class="flex items-center space-x-2">
-          <button onclick="copyEmailText()" class="px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 bg-slate-800 hover:bg-slate-700 transition">
-            Copy Text
-          </button>
-          <a id="modal-mailto-link" href="#" target="_blank" class="px-3 py-1.5 rounded-lg text-xs font-medium text-white bg-emerald-600 hover:bg-emerald-500 transition inline-flex items-center space-x-1">
-            <span>Open in Mail / Gmail</span>
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
-            </svg>
-          </a>
+      <!-- =================================================================== -->
+      <!-- DATA TABLE (High Contrast, Dense, Professional) -->
+      <!-- =================================================================== -->
+      <div class="bg-white border border-slate-200 rounded-lg shadow-xs overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs text-slate-700">
+            <thead class="bg-slate-50 border-b border-slate-200 text-[11px] font-semibold text-slate-600 uppercase tracking-wider select-none">
+              <tr>
+                <th scope="col" class="py-3 px-4">Importer / Company</th>
+                <th scope="col" class="py-3 px-4">Contact Point & Verification</th>
+                <th scope="col" class="py-3 px-4">12M FCL Volume</th>
+                <th scope="col" class="py-3 px-4">Indonesian Suppliers</th>
+                <th scope="col" class="py-3 px-4">Pipeline Status</th>
+                <th scope="col" class="py-3 px-4 text-right">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="buyers-table-body" class="divide-y divide-slate-100 font-normal">
+              <!-- Rendered by JS -->
+            </tbody>
+          </table>
         </div>
-        <button onclick="markCurrentAsBlasted()" class="px-4 py-1.5 rounded-lg text-xs font-medium text-sky-400 bg-sky-500/10 hover:bg-sky-500/20 border border-sky-500/30 transition">
-          Mark as Blasted
-        </button>
+
+        <!-- Empty State -->
+        <div id="empty-state" class="hidden py-14 text-center">
+          <svg class="mx-auto h-8 w-8 text-slate-400 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          <p class="text-xs font-semibold text-slate-800">No buyer records match your criteria.</p>
+          <p class="text-[11px] text-slate-500 mt-0.5">Try clearing the search filter or switching to another pipeline tab.</p>
+        </div>
       </div>
+
     </div>
   </div>
 
-  <!-- EMBEDDED DATABASE -->
+  <!-- ========================================================================= -->
+  <!-- SLIDE-OVER DETAIL & PITCH DRAWER (Linear Style, from the right) -->
+  <!-- ========================================================================= -->
+  <div id="drawer-backdrop" onclick="closeDrawer()" class="hidden fixed inset-0 bg-slate-900/20 backdrop-blur-xs z-40 transition-opacity"></div>
+  
+  <aside id="detail-drawer" class="fixed inset-y-0 right-0 w-[560px] bg-white border-l border-slate-200 shadow-2xl z-50 transform translate-x-full transition-transform duration-200 ease-in-out flex flex-col">
+    
+    <!-- Drawer Header -->
+    <div class="h-14 px-6 border-b border-slate-200 flex items-center justify-between flex-shrink-0 bg-slate-50/60">
+      <div class="flex items-center space-x-2">
+        <span id="drawer-badge-status"></span>
+        <span class="text-xs font-mono text-slate-400" id="drawer-id">BUYER-001</span>
+      </div>
+      <button onclick="closeDrawer()" class="p-1 rounded text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 transition">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <!-- Drawer Scrollable Body -->
+    <div class="flex-1 overflow-y-auto p-6 space-y-6 text-xs text-slate-700">
+      
+      <!-- Company Overview Header -->
+      <div>
+        <h3 id="drawer-company" class="text-lg font-bold text-slate-900 tracking-tight leading-tight">Company Name</h3>
+        <div class="mt-1 flex items-center space-x-3 text-slate-500">
+          <span id="drawer-state" class="font-mono text-xs font-medium text-slate-700 bg-slate-100 px-1.5 py-0.5 rounded border border-slate-200">WA</span>
+          <span id="drawer-website-container"></span>
+          <span id="drawer-phone" class="text-slate-500 font-mono text-[11px]">+1 800-000-0000</span>
+        </div>
+        <p id="drawer-address" class="text-slate-500 mt-2 text-[11px] leading-relaxed">Address details</p>
+      </div>
+
+      <!-- Trade Volume Breakdown -->
+      <div class="grid grid-cols-2 gap-3 p-3.5 rounded-lg border border-slate-200 bg-slate-50/80">
+        <div>
+          <span class="text-[10px] font-semibold uppercase tracking-wider text-slate-400">12M Sea Shipments</span>
+          <div class="mt-1 text-base font-bold text-slate-900 font-mono tabular-nums"><span id="drawer-12m">0</span> FCL</div>
+          <div class="text-[10px] text-slate-500 mt-0.5">Containers imported in last 12 months</div>
+        </div>
+        <div>
+          <span class="text-[10px] font-semibold uppercase tracking-wider text-slate-400">Total Historical Volume</span>
+          <div class="mt-1 text-base font-bold text-slate-900 font-mono tabular-nums"><span id="drawer-total">0</span> FCL</div>
+          <div class="text-[10px] text-slate-500 mt-0.5">All-time US customs entries</div>
+        </div>
+      </div>
+
+      <!-- Verified Suppliers in Indonesia -->
+      <div>
+        <span class="text-[10px] font-semibold uppercase tracking-wider text-slate-400 block mb-1.5">Existing Indonesian Suppliers (Competitors)</span>
+        <div id="drawer-suppliers" class="flex flex-wrap gap-1.5">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+
+      <!-- Customs Product Sample -->
+      <div>
+        <span class="text-[10px] font-semibold uppercase tracking-wider text-slate-400 block mb-1">Customs Cargo Description Sample</span>
+        <div id="drawer-sample" class="p-2.5 rounded bg-slate-50 border border-slate-200 font-mono text-[11px] text-slate-600 leading-relaxed break-words">
+          Sample description
+        </div>
+      </div>
+
+      <!-- Cold Pitch Composer Section -->
+      <div class="pt-2 border-t border-slate-200 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-900">Direct Sourcing Cold Pitch</span>
+          <span id="drawer-email-target" class="font-mono text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded text-[11px] border border-emerald-200 font-medium">email@domain.com</span>
+        </div>
+
+        <div class="space-y-1">
+          <label class="text-[11px] font-medium text-slate-600">Subject</label>
+          <input type="text" id="drawer-subject" class="w-full bg-slate-50 border border-slate-200 rounded px-2.5 py-1.5 text-xs text-slate-900 font-mono focus:outline-none focus:border-slate-400 focus:bg-white transition">
+        </div>
+
+        <div class="space-y-1">
+          <label class="text-[11px] font-medium text-slate-600">Email Body</label>
+          <textarea id="drawer-body" rows="9" class="w-full bg-slate-50 border border-slate-200 rounded p-2.5 text-xs text-slate-800 font-mono leading-relaxed focus:outline-none focus:border-slate-400 focus:bg-white transition"></textarea>
+        </div>
+
+        <!-- Notes / Blasting log -->
+        <div class="space-y-1">
+          <label class="text-[11px] font-medium text-slate-600">Internal Follow-up Notes</label>
+          <input type="text" id="drawer-notes" placeholder="e.g. Sent introductory catalog. Follow up next Tuesday." class="w-full bg-slate-50 border border-slate-200 rounded px-2.5 py-1.5 text-xs text-slate-900 focus:outline-none focus:border-slate-400 focus:bg-white transition">
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Drawer Footer Actions -->
+    <div class="h-16 px-6 border-t border-slate-200 bg-slate-50 flex items-center justify-between flex-shrink-0">
+      <div class="flex items-center space-x-2">
+        <button onclick="copyDrawerEmailText()" class="px-3 py-1.5 rounded text-xs font-medium text-slate-700 bg-white hover:bg-slate-100 border border-slate-200 shadow-xs transition">
+          Copy Text
+        </button>
+        <a id="drawer-mailto-link" href="#" target="_blank" class="px-3 py-1.5 rounded text-xs font-medium text-white bg-slate-900 hover:bg-slate-800 shadow-xs transition inline-flex items-center space-x-1">
+          <span>Open in Mail</span>
+          <svg class="w-3 h-3 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+        </a>
+      </div>
+
+      <button onclick="markDrawerBuyerAsBlasted()" class="px-3.5 py-1.5 rounded text-xs font-medium text-sky-800 bg-sky-50 hover:bg-sky-100 border border-sky-200 transition">
+        Mark as Blasted
+      </button>
+    </div>
+
+  </aside>
+
+  <!-- ========================================================================= -->
+  <!-- CLIENT JAVASCRIPT & DATA HANDLING -->
+  <!-- ========================================================================= -->
   <script>
-    // Embedded dataset for zero-server offline compatibility
     const EMBEDDED_BUYERS = {json_str};
 
     let allBuyers = [...EMBEDDED_BUYERS];
     let currentFilterTab = 'all';
-    let activeModalBuyer = null;
+    let activeDrawerBuyer = null;
 
-    // Initialize
     document.addEventListener('DOMContentLoaded', () => {{
-      // Try to fetch live from server if available
       syncData();
     }});
 
     async function syncData() {{
       const spinner = document.getElementById('sync-spinner');
-      spinner.classList.add('animate-spin');
+      if (spinner) spinner.classList.add('animate-spin');
 
       try {{
         const resp = await fetch('/api/buyers');
@@ -328,9 +440,9 @@ def generate():
           }}
         }}
       }} catch (err) {{
-        console.log('Running in local offline mode with embedded data.');
+        // Offline file:// mode fallback
       }} finally {{
-        spinner.classList.remove('animate-spin');
+        if (spinner) spinner.classList.remove('animate-spin');
         updateDashboard();
       }}
     }}
@@ -359,7 +471,6 @@ def generate():
         document.getElementById('stat-rate').innerText = `${{rate}}% Rate`;
       }}
 
-      // Tab counts
       document.getElementById('count-all').innerText = total;
       document.getElementById('count-ready').innerText = ready;
       document.getElementById('count-blasted').innerText = blasted;
@@ -369,14 +480,25 @@ def generate():
 
     function setFilterTab(tabName) {{
       currentFilterTab = tabName;
+      
+      const tabLabels = {{
+        'all': 'All Importers',
+        'ready': 'Ready to Blast',
+        'blasted': 'Blasted / Sent',
+        'replied': 'Replied / Warm',
+        'need_enrichment': 'Need Enrichment'
+      }};
+      document.getElementById('active-tab-label').innerText = tabLabels[tabName] || 'All Importers';
+
       ['all', 'ready', 'blasted', 'replied', 'need_enrichment'].forEach(t => {{
         const btn = document.getElementById(`tab-${{t}}`);
         if (t === tabName) {{
-          btn.className = 'px-3 py-1.5 rounded-md font-medium text-white bg-slate-800 transition';
+          btn.className = 'w-full flex items-center justify-between px-2.5 py-2 text-xs font-semibold rounded text-slate-900 bg-slate-100 transition';
         }} else {{
-          btn.className = 'px-3 py-1.5 rounded-md font-medium text-slate-400 hover:text-white transition';
+          btn.className = 'w-full flex items-center justify-between px-2.5 py-2 text-xs font-medium rounded text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition';
         }}
       }});
+
       renderTable();
     }}
 
@@ -384,13 +506,11 @@ def generate():
       const query = (document.getElementById('search-input').value || '').toLowerCase().trim();
 
       return allBuyers.filter(b => {{
-        // Tab filter
         if (currentFilterTab === 'ready' && b.status !== 'Ready to Blast') return false;
         if (currentFilterTab === 'blasted' && b.status !== 'Blasted') return false;
         if (currentFilterTab === 'replied' && b.status !== 'Replied') return false;
         if (currentFilterTab === 'need_enrichment' && b.status !== 'Need Enrichment') return false;
 
-        // Search query
         if (query) {{
           const cname = (b.company_name || '').toLowerCase();
           const email = (b.primary_email || '').toLowerCase();
@@ -416,47 +536,47 @@ def generate():
       }}
 
       emptyState.classList.add('hidden');
-      tbody.innerHTML = filtered.map(b => {{
+      tbody.innerHTML = filtered.map((b, idx) => {{
         const statusBadge = getStatusBadge(b.status);
         const suppliersList = (b.indonesian_suppliers || []).map(s => 
-          `<span class="inline-block px-1.5 py-0.5 text-[10px] bg-slate-800 border border-slate-700/60 rounded text-slate-300 mr-1">${{s.replace('PT ', '')}}</span>`
+          `<span class="inline-block px-1.5 py-0.5 text-[10px] bg-slate-100 border border-slate-200 rounded text-slate-700 mr-1 font-medium">${{s.replace('PT ', '')}}</span>`
         ).join('');
 
         const emailCell = b.primary_email ? `
-          <div class="space-y-0.5">
+          <div>
             <div class="flex items-center space-x-1.5">
-              <span class="font-mono text-emerald-400 font-medium">${{b.primary_email}}</span>
-              <button onclick="copyToClipboard('${{b.primary_email}}')" title="Copy Email" class="text-slate-500 hover:text-slate-300">
+              <span class="font-mono text-slate-900 font-medium text-[11px]">${{b.primary_email}}</span>
+              <button onclick="event.stopPropagation(); copyToClipboard('${{b.primary_email}}')" title="Copy Email" class="text-slate-400 hover:text-slate-700">
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
               </button>
             </div>
-            <div class="text-[10px] text-slate-500 flex items-center space-x-1">
+            <div class="text-[10px] text-slate-500 flex items-center space-x-1 mt-0.5">
               <span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-              <span>Confidence: ${{b.confidence_score}}% (${{b.contact_type || 'Verified'}})</span>
+              <span>${{b.confidence_score}}% confidence (${{b.contact_type || 'Verified'}})</span>
             </div>
           </div>
         ` : `
-          <div class="text-slate-500 italic flex items-center space-x-1">
-            <span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-600"></span>
-            <span>No email found yet</span>
+          <div class="text-slate-400 italic text-[11px] flex items-center space-x-1.5">
+            <span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300"></span>
+            <span>Needs enrichment</span>
           </div>
         `;
 
-        const websiteLink = b.website ? 
-          `<a href="https://${{b.website}}" target="_blank" class="text-xs text-sky-400 hover:underline flex items-center space-x-1">
+        const websiteDomain = b.website ? 
+          `<a href="https://${{b.website}}" target="_blank" onclick="event.stopPropagation();" class="text-[11px] text-slate-500 hover:text-slate-900 hover:underline inline-flex items-center space-x-1">
             <span>${{b.website}}</span>
-            <svg class="w-3 h-3 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            <svg class="w-3 h-3 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
           </a>` : '';
 
         return `
-          <tr class="hover:bg-slate-800/40 transition group">
+          <tr onclick="openDrawer('${{b.id}}')" class="hover:bg-slate-50/80 cursor-pointer transition">
             <td class="py-3 px-4">
-              <div class="font-medium text-white text-sm flex items-center space-x-2">
-                <span>${{b.company_name}}</span>
-                <span class="px-1.5 py-0.2 rounded text-[10px] bg-slate-800 text-slate-400 font-mono">${{b.state}}</span>
+              <div class="flex items-center space-x-2">
+                <span class="font-semibold text-slate-900 text-xs">${{b.company_name}}</span>
+                <span class="px-1.5 py-0.2 rounded text-[10px] bg-slate-100 text-slate-600 font-mono font-medium">${{b.state}}</span>
               </div>
-              <div class="mt-0.5">${{websiteLink}}</div>
-              <div class="text-[11px] text-slate-500 truncate max-w-xs mt-0.5">${{b.address || ''}}</div>
+              <div class="mt-0.5">${{websiteDomain}}</div>
+              <div class="text-[11px] text-slate-400 truncate max-w-xs mt-0.5">${{b.address || 'United States'}}</div>
             </td>
 
             <td class="py-3 px-4">
@@ -464,24 +584,24 @@ def generate():
             </td>
 
             <td class="py-3 px-4 whitespace-nowrap">
-              <div class="text-white font-medium">${{b.shipments_12m || 0}} FCL <span class="text-slate-500 font-normal">/ yr</span></div>
-              <div class="text-[11px] text-slate-500">Total: ${{b.total_shipments || 0}} containers</div>
+              <div class="font-mono text-xs font-semibold text-slate-900 tabular-nums">${{b.shipments_12m || 0}} FCL <span class="font-normal text-slate-400 font-sans text-[11px]">/ yr</span></div>
+              <div class="text-[10px] text-slate-500 tabular-nums">Total: ${{b.total_shipments || 0}} containers</div>
             </td>
 
             <td class="py-3 px-4 max-w-xs">
-              <div class="flex flex-wrap gap-1">${{suppliersList || '<span class="text-slate-600">-</span>'}}</div>
+              <div class="flex flex-wrap gap-1">${{suppliersList || '<span class="text-slate-300 text-[11px]">-</span>'}}</div>
             </td>
 
             <td class="py-3 px-4 whitespace-nowrap">
               ${{statusBadge}}
-              ${{b.blasted_at ? `<div class="text-[10px] text-slate-500 mt-1">Blasted: ${{b.blasted_at}}</div>` : ''}}
+              ${{b.blasted_at ? `<div class="text-[10px] text-slate-400 mt-1 font-mono">${{b.blasted_at}}</div>` : ''}}
             </td>
 
-            <td class="py-3 px-4 text-right whitespace-nowrap space-x-1">
-              <button onclick="openEmailModal('${{b.id}}')" class="px-2.5 py-1 text-xs font-medium rounded bg-emerald-500/10 text-emerald-400 hover:bg-emerald-500/20 border border-emerald-500/30 transition">
-                Pitch Draft
+            <td class="py-3 px-4 text-right whitespace-nowrap space-x-2" onclick="event.stopPropagation();">
+              <button onclick="openDrawer('${{b.id}}')" class="px-2.5 py-1 text-xs font-medium rounded bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 shadow-xs transition">
+                Draft Pitch
               </button>
-              <select onchange="updateBuyerStatus('${{b.id}}', this.value)" class="bg-slate-950 border border-slate-800 rounded px-2 py-1 text-[11px] text-slate-300 focus:outline-none">
+              <select onchange="updateBuyerStatus('${{b.id}}', this.value)" class="bg-white border border-slate-200 rounded px-2 py-1 text-[11px] text-slate-700 focus:outline-none focus:border-slate-400 font-medium">
                 <option value="Ready to Blast" ${{b.status === 'Ready to Blast' ? 'selected' : ''}}>Ready</option>
                 <option value="Blasted" ${{b.status === 'Blasted' ? 'selected' : ''}}>Blasted</option>
                 <option value="Replied" ${{b.status === 'Replied' ? 'selected' : ''}}>Replied</option>
@@ -496,90 +616,120 @@ def generate():
     function getStatusBadge(status) {{
       switch(status) {{
         case 'Ready to Blast':
-          return '<span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">Ready to Blast</span>';
+          return '<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200/60">Ready to Blast</span>';
         case 'Blasted':
-          return '<span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-sky-500/10 text-sky-400 border border-sky-500/20">Blasted / Sent</span>';
+          return '<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-sky-50 text-sky-700 border border-sky-200/60">Blasted / Sent</span>';
         case 'Replied':
-          return '<span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-amber-500/10 text-amber-400 border border-amber-500/20">Replied / Warm</span>';
+          return '<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-amber-50 text-amber-800 border border-amber-200/60">Replied / Warm</span>';
         default:
-          return '<span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-slate-800 text-slate-400 border border-slate-700">Need Enrichment</span>';
+          return '<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-slate-100 text-slate-600 border border-slate-200">Need Enrichment</span>';
       }}
     }}
 
-    function openEmailModal(buyerId) {{
+    function openDrawer(buyerId) {{
       const buyer = allBuyers.find(b => b.id === buyerId);
       if (!buyer) return;
-      activeModalBuyer = buyer;
+      activeDrawerBuyer = buyer;
 
-      document.getElementById('modal-target-company').innerText = buyer.company_name;
-      document.getElementById('modal-email').innerText = buyer.primary_email || 'procurement@' + (buyer.website || 'importer.com');
-      document.getElementById('modal-fcl').innerText = `${{buyer.shipments_12m || 0}} FCL Containers`;
-      document.getElementById('modal-suppliers').innerText = (buyer.indonesian_suppliers || []).join(', ') || 'Indonesian Packers';
+      document.getElementById('drawer-id').innerText = buyer.id;
+      document.getElementById('drawer-company').innerText = buyer.company_name;
+      document.getElementById('drawer-state').innerText = buyer.state || 'US';
+      document.getElementById('drawer-phone').innerText = buyer.phone || '+1 (US Office)';
+      document.getElementById('drawer-address').innerText = buyer.address || 'United States';
+      document.getElementById('drawer-12m').innerText = buyer.shipments_12m || 0;
+      document.getElementById('drawer-total').innerText = buyer.total_shipments || 0;
+      document.getElementById('drawer-sample').innerText = buyer.product_sample || 'Frozen Shrimp / Cephalopods (IQF / Block)';
+      document.getElementById('drawer-notes').value = buyer.notes || '';
+
+      document.getElementById('drawer-badge-status').innerHTML = getStatusBadge(buyer.status);
+
+      if (buyer.website) {{
+        document.getElementById('drawer-website-container').innerHTML = 
+          `<a href="https://${{buyer.website}}" target="_blank" class="text-xs text-sky-600 hover:underline font-medium">${{buyer.website}}</a>`;
+      }} else {{
+        document.getElementById('drawer-website-container').innerHTML = '<span class="text-slate-400 text-xs">No website</span>';
+      }}
+
+      // Suppliers tags
+      const sups = buyer.indonesian_suppliers || [];
+      if (sups.length > 0) {{
+        document.getElementById('drawer-suppliers').innerHTML = sups.map(s => 
+          `<span class="px-2 py-1 rounded bg-slate-100 border border-slate-200 font-medium text-slate-800 text-[11px]">${{s}}</span>`
+        ).join('');
+      }} else {{
+        document.getElementById('drawer-suppliers').innerHTML = '<span class="text-slate-400">No Indonesian exporter history recorded</span>';
+      }}
+
+      // Pitch generation
+      const targetEmail = buyer.primary_email || `procurement@${{buyer.website || 'seafood.com'}}`;
+      document.getElementById('drawer-email-target').innerText = targetEmail;
 
       const subject = `Direct Indonesian Seafood Supply (FOB/CIF) - ${{buyer.company_name}} Sourcing Allocation`;
       const body = `Dear Procurement Team at ${{buyer.company_name}},
 
-We noticed ${{buyer.company_name}}'s regular container imports of Frozen Vannamei Shrimp and Cephalopods from Indonesia (over ${{buyer.shipments_12m || 0}} FCL in the last 12 months).
+We noticed ${{buyer.company_name}}'s regular container imports of Frozen Vannamei Shrimp and Cephalopods from Indonesia (${{buyer.shipments_12m || 0}} FCL recorded in the past 12 months).
 
-Gocean is an Indonesian seafood export & trading partner based in Surabaya, connecting US direct seafood importers with certified processing facilities (HACCP, US FDA Foreign Supplier Verification registered, BAP compliant).
+Gocean is an Indonesian seafood exporter & trading partner based in Surabaya, connecting US direct importers with certified packing facilities (HACCP, US FDA Foreign Supplier Verification registered, BAP compliant).
 
-We currently have immediate container allocation for Q1 2027 loading:
+We currently have immediate container allocation for upcoming shipment cycles:
 - Frozen Vannamei Shrimp (IQF / Block, HLSO, PDTO, Raw & Cooked, sizes 16/20, 21/25, 26/30, 31/40)
 - Frozen Baby Octopus (Whole Cleaned, Flower style, Block & IQF)
 - Frozen Squid / Cuttlefish (Tubes & Tentacles)
 
-Are you open to reviewing our current FOB Surabaya and CIF US West Coast spot quotation for next month's loading schedule?
+Are you open to reviewing our current FOB Surabaya and CIF US West Coast / East Coast spot price schedule?
 
 Best regards,
 
 Dimitri Ahmad
 Head of Sourcing & Trade Desk | Gocean Export
 Surabaya, Indonesia
-WhatsApp: +62 812-XXXX-XXXX
-Website: gocean.id`;
+Email: dimitri@gocean.id
+Website: https://gocean.id`;
 
-      document.getElementById('modal-subject').value = subject;
-      document.getElementById('modal-body').value = body;
+      document.getElementById('drawer-subject').value = subject;
+      document.getElementById('drawer-body').value = body;
 
       const recipient = buyer.primary_email || '';
       const mailtoUrl = `mailto:${{encodeURIComponent(recipient)}}?subject=${{encodeURIComponent(subject)}}&body=${{encodeURIComponent(body)}}`;
-      document.getElementById('modal-mailto-link').href = mailtoUrl;
+      document.getElementById('drawer-mailto-link').href = mailtoUrl;
 
-      document.getElementById('email-modal').classList.remove('hidden');
+      // Show drawer
+      document.getElementById('drawer-backdrop').classList.remove('hidden');
+      document.getElementById('detail-drawer').classList.remove('translate-x-full');
     }}
 
-    function closeEmailModal() {{
-      document.getElementById('email-modal').classList.add('hidden');
-      activeModalBuyer = null;
+    function closeDrawer() {{
+      document.getElementById('drawer-backdrop').classList.add('hidden');
+      document.getElementById('detail-drawer').classList.add('translate-x-full');
+      activeDrawerBuyer = null;
     }}
 
-    function copyEmailText() {{
-      const subject = document.getElementById('modal-subject').value;
-      const body = document.getElementById('modal-body').value;
-      const fullText = `Subject: ${{subject}}\\n\\n${{body}}`;
-      copyToClipboard(fullText);
+    function copyDrawerEmailText() {{
+      const subject = document.getElementById('drawer-subject').value;
+      const body = document.getElementById('drawer-body').value;
+      copyToClipboard(`Subject: ${{subject}}\\n\\n${{body}}`);
       alert('Email pitch copied to clipboard.');
     }}
 
-    async function markCurrentAsBlasted() {{
-      if (!activeModalBuyer) return;
-      await updateBuyerStatus(activeModalBuyer.id, 'Blasted', 'Pitch dispatched via dashboard modal.');
-      closeEmailModal();
+    async function markDrawerBuyerAsBlasted() {{
+      if (!activeDrawerBuyer) return;
+      const notes = document.getElementById('drawer-notes').value || 'Pitch dispatched via dashboard.';
+      await updateBuyerStatus(activeDrawerBuyer.id, 'Blasted', notes);
+      closeDrawer();
     }}
 
     async function updateBuyerStatus(buyerId, newStatus, customNotes) {{
       const buyer = allBuyers.find(b => b.id === buyerId);
       if (buyer) {{
         buyer.status = newStatus;
-        if (newStatus === 'Blasted') {{
+        if (newStatus === 'Blasted' && !buyer.blasted_at) {{
           buyer.blasted_at = new Date().toISOString().replace('T', ' ').substring(0, 16) + ' WIB';
         }}
-        if (customNotes) {{
+        if (customNotes !== undefined) {{
           buyer.notes = customNotes;
         }}
       }}
 
-      // Post update to local server if live
       try {{
         await fetch(`/api/buyers/${{encodeURIComponent(buyerId)}}/status`, {{
           method: 'POST',
@@ -587,10 +737,13 @@ Website: gocean.id`;
           body: JSON.stringify({{ status: newStatus, notes: customNotes || '' }})
         }});
       }} catch(e) {{
-        console.log('Saved to local session state.');
+        // Offline file mode
       }}
 
       updateDashboard();
+      if (activeDrawerBuyer && activeDrawerBuyer.id === buyerId) {{
+        document.getElementById('drawer-badge-status').innerHTML = getStatusBadge(newStatus);
+      }}
     }}
 
     function copyToClipboard(text) {{
@@ -621,11 +774,16 @@ Website: gocean.id`;
       const encodedUri = encodeURI(csvContent);
       const link = document.createElement("a");
       link.setAttribute("href", encodedUri);
-      link.setAttribute("download", `gocean_blasting_dashboard_${{currentFilterTab}}.csv`);
+      link.setAttribute("download", `gocean_seafood_buyers_${{currentFilterTab}}.csv`);
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
     }}
+
+    // Close drawer on Escape key
+    document.addEventListener('keydown', (e) => {{
+      if (e.key === 'Escape') closeDrawer();
+    }});
   </script>
 </body>
 </html>'''
@@ -633,7 +791,8 @@ Website: gocean.id`;
     with open(OUTPUT_HTML, "w", encoding="utf-8") as f:
         f.write(html_content)
 
-    print(f"[OK] Successfully generated: {OUTPUT_HTML} ({len(html_content):,} bytes)")
+    print(f"[OK] Generated Light-Theme Anti-Slop Dashboard: {OUTPUT_HTML} ({len(html_content):,} bytes)")
+
 
 if __name__ == "__main__":
     generate()
