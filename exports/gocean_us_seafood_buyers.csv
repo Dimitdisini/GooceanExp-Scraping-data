@@ -1,16 +1,110 @@
-﻿Company Name,State,Website,Corporate Phone,Primary Contact Email,Confidence Score,Contact Type,MX Server Active,12M Shipments (FCL),Total Historical Shipments,Existing Indonesian Suppliers,Target Commodities,Full Address,Product Sample in Customs,Outreach Status
-Aqua Star Usa,,aquastar.com,,feedback@aquastar.com,85%,General Corporate Inquiries,Yes,254,1952,PT Bumi Menara Internusa (BMI); Bumi Menara Internusa; PT Bahari Makmur Sejati (BMS); Bahari Makmur Sejati,"Frozen Vannamei / Black Tiger Shrimp, Octopus, Squid",,Frozen Shrimp / Cephalopods,Ready to Contact
-High Liner Foods,,highliner.com,,feedback@highliner.com,85%,General Corporate Inquiries,Yes,225,1226,PT Bumi Menara Internusa (BMI); Bumi Menara Internusa,"Frozen Vannamei / Black Tiger Shrimp, Octopus, Squid",,Frozen Shrimp / Cephalopods,Ready to Contact
-Lawrence Wholesale,,lawrencewholesale.com,,hello@lwllc.com,85%,General Corporate Inquiries,Yes,141,325,PT Bumi Menara Internusa (BMI); Bumi Menara Internusa,"Frozen Vannamei / Black Tiger Shrimp, Octopus, Squid",,Frozen Shrimp / Cephalopods,Ready to Contact
-Eastern Fish,,easternfish.com,,seafood@easternfish.com,95%,Scraped Procurement / Commercial,Yes,128,1190,PT Bumi Menara Internusa (BMI); PT Bahari Makmur Sejati (BMS); Bahari Makmur Sejati,"Frozen Vannamei / Black Tiger Shrimp, Octopus, Squid",,Frozen Shrimp / Cephalopods,Ready to Contact
-Tb Fish Import,,tbfish.com,,seafood@tbfish.com,65%,Synthesized Trade Pattern (seafood),Yes,120,1806,PT Bumi Menara Internusa (BMI); Bumi Menara Internusa,"Frozen Vannamei / Black Tiger Shrimp, Octopus, Squid",,Frozen Shrimp / Cephalopods,Ready to Contact
-Hanwa Steel Service Mexicana,,,,,0%,Unverified,No,103,513,PT Bumi Menara Internusa (BMI),"Frozen Vannamei / Black Tiger Shrimp, Octopus, Squid",,Frozen Shrimp / Cephalopods,Ready to Contact
-Hanwa American,,,,,0%,Unverified,No,69,1166,PT Bumi Menara Internusa (BMI),"Frozen Vannamei / Black Tiger Shrimp, Octopus, Squid",,Frozen Shrimp / Cephalopods,Ready to Contact
-Southwind Foods,,southwindfish.com,,seafood@southwindfish.com,65%,Synthesized Trade Pattern (seafood),Yes,48,2818,PT Bahari Makmur Sejati (BMS); Bahari Makmur Sejati,"Frozen Vannamei / Black Tiger Shrimp, Octopus, Squid",,Frozen Shrimp / Cephalopods,Ready to Contact
-Censea,,censea.com,,hello@censea.com,85%,General Corporate Inquiries,Yes,24,41,PT Bumi Menara Internusa (BMI),"Frozen Vannamei / Black Tiger Shrimp, Octopus, Squid",,Frozen Shrimp / Cephalopods,Ready to Contact
-Federal Signal,,federalsignal.com,,ihudson@federalsignal.com,80%,Direct Contact,Yes,21,193,PT Bumi Menara Internusa (BMI),"Frozen Vannamei / Black Tiger Shrimp, Octopus, Squid",,Frozen Shrimp / Cephalopods,Ready to Contact
-White Oak Commercial Finance,,whiteoakcommercialfinance.com,,seafood@whiteoakcommercialfinance.com,65%,Synthesized Trade Pattern (seafood),Yes,15,640,PT Bumi Menara Internusa (BMI); PT Bahari Makmur Sejati (BMS); Bahari Makmur Sejati,"Frozen Vannamei / Black Tiger Shrimp, Octopus, Squid",,Frozen Shrimp / Cephalopods,Ready to Contact
-Seattle Shrimp & Seafood,,seattleshrimp.com,,seafood@seattleshrimp.com,65%,Synthesized Trade Pattern (seafood),Yes,14,28,PT Bumi Menara Internusa (BMI),"Frozen Vannamei / Black Tiger Shrimp, Octopus, Squid",,Frozen Shrimp / Cephalopods,Ready to Contact
-Monarch Trade,,monarch-trade.com,,seafood@monarch-trade.com,65%,Synthesized Trade Pattern (seafood),Yes,13,36,PT Bumi Menara Internusa (BMI),"Frozen Vannamei / Black Tiger Shrimp, Octopus, Squid",,Frozen Shrimp / Cephalopods,Ready to Contact
-Seafood Management Serv,,seafoodmanagement.com,,seafood@seafoodmanagement.com,65%,Synthesized Trade Pattern (seafood),Yes,13,13,PT Bahari Makmur Sejati (BMS); Bahari Makmur Sejati,"Frozen Vannamei / Black Tiger Shrimp, Octopus, Squid",,Frozen Shrimp / Cephalopods,Ready to Contact
-Fisher King Seafoods,,fisherkingseafoods.com,,sales@fisherkingseafoods.com,95%,Scraped Procurement / Commercial,Yes,12,145,PT Bumi Menara Internusa (BMI),"Frozen Vannamei / Black Tiger Shrimp, Octopus, Squid",,Frozen Shrimp / Cephalopods,Ready to Contact
+﻿ID,Company Name,Status,State,Website,Primary Contact Email,Confidence Score,MX Active,12M Shipments (FCL),Total Shipments,Existing Indonesian Suppliers,Blasted At,Notes
+BUYER-001,Aqua Star Usa,Blasted,US,aquastar.com,feedback@aquastar.com,85%,Yes,254,1952,PT Bumi Menara Internusa (BMI); Bumi Menara Internusa; PT Bahari Makmur Sejati (BMS); Bahari Makmur Sejati,2026-11-28 09:15 WIB,Pitch sent to VP Sourcing & Procurement Desk. Follow-up scheduled 2 Dec 2026.
+BUYER-002,High Liner Foods,Blasted,US,highliner.com,feedback@highliner.com,85%,Yes,225,1226,PT Bumi Menara Internusa (BMI); Bumi Menara Internusa,2026-11-28 10:30 WIB,Sent introduction deck via Gmail. Waiting for quota allocation for Q1 2027.
+BUYER-003,Lawrence Wholesale,Ready to Blast,US,lawrencewholesale.com,hello@lwllc.com,85%,Yes,141,325,PT Bumi Menara Internusa (BMI); Bumi Menara Internusa,-,Email verified with active MX server. Pitch ready to dispatch.
+BUYER-004,Eastern Fish,Replied,US,easternfish.com,seafood@easternfish.com,95%,Yes,128,1190,PT Bumi Menara Internusa (BMI); PT Bahari Makmur Sejati (BMS); Bahari Makmur Sejati,2026-11-26 14:00 WIB,"Buyer replied: Requesting FOB Surabaya pricing for Frozen Vannamei IQF 16/20, 21/25, and Baby Octopus."
+BUYER-005,Tb Fish Import,Ready to Blast,US,tbfish.com,seafood@tbfish.com,75%,Yes,120,1806,PT Bumi Menara Internusa (BMI); Bumi Menara Internusa,-,Email verified with active MX server. Pitch ready to dispatch.
+BUYER-006,Hanwa Steel Service Mexicana,Need Enrichment,US,,,0%,No,103,513,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-007,Hanwa American,Need Enrichment,US,,,0%,No,69,1166,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-008,Southwind Foods,Ready to Blast,US,southwindfish.com,seafood@southwindfish.com,75%,Yes,48,2818,PT Bahari Makmur Sejati (BMS); Bahari Makmur Sejati,-,Email verified with active MX server. Pitch ready to dispatch.
+BUYER-009,Censea,Ready to Blast,US,censea.com,sales@censea.com,85%,Yes,24,41,PT Bumi Menara Internusa (BMI),-,Email verified with active MX server. Pitch ready to dispatch.
+BUYER-010,Federal Signal,Ready to Blast,US,federalsignal.com,inquiries@federalsignal.com,65%,Yes,21,193,PT Bumi Menara Internusa (BMI),-,Email verified with active MX server. Pitch ready to dispatch.
+BUYER-011,White Oak Commercial Finance,Need Enrichment,US,whiteoakcommercialfinance.com,,0%,No,15,640,PT Bumi Menara Internusa (BMI); PT Bahari Makmur Sejati (BMS); Bahari Makmur Sejati,-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-012,Seattle Shrimp & Seafood,Ready to Blast,US,seattleshrimp.com,info@seattleshrimp.com,80%,Yes,14,28,PT Bumi Menara Internusa (BMI),-,Email verified with active MX server. Pitch ready to dispatch.
+BUYER-013,Monarch Trade,Ready to Blast,US,monarch-trade.com,contact@monarch-trade.com,70%,Yes,13,36,PT Bumi Menara Internusa (BMI),-,Email verified with active MX server. Pitch ready to dispatch.
+BUYER-014,Seafood Management Serv,Need Enrichment,US,seafoodmanagement.com,,0%,No,13,13,PT Bahari Makmur Sejati (BMS); Bahari Makmur Sejati,-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-015,Fisher King Seafoods,Ready to Blast,US,fisherkingseafoods.com,sales@fisherkingseafoods.com,90%,Yes,12,145,PT Bumi Menara Internusa (BMI),-,Email verified with active MX server. Pitch ready to dispatch.
+BUYER-016,Ocean Seafood,Need Enrichment,US,,,0%,No,11,28,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-017,Trapa Forest Products Us,Need Enrichment,US,,,0%,No,10,12,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-018,San Diego Vista Steel Svc,Need Enrichment,US,,,0%,No,8,329,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-019,Fishy Vietnam,Need Enrichment,US,,,0%,No,8,16,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-020,Dalian Zhengjun Foodstuffs,Need Enrichment,US,,,0%,No,6,13,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-021,Barrufet Seafood,Need Enrichment,US,,,0%,No,5,11,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-022,Gold Helm Import & Export,Need Enrichment,US,,,0%,No,5,5,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-023,Maresmar S L,Need Enrichment,US,,,0%,No,4,19,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-024,Klaas Puul Maroc,Need Enrichment,US,,,0%,No,4,16,PT Bumi Menara Internusa (BMI); Bumi Menara Internusa,-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-025,Qingdao Beiyang Jiamei Seafood,Need Enrichment,US,,,0%,No,4,6,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-026,Dalian Great Mother Fisheries,Need Enrichment,US,,,0%,No,4,5,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-027,Jiangsu High Hope Arser,Need Enrichment,US,,,0%,No,4,5,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-028,L A Cold Storage Central,Need Enrichment,US,,,0%,No,3,16,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-029,Tan Hai Hoa,Need Enrichment,US,,,0%,No,3,7,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-030,Pt Baramuda Bahari,Need Enrichment,US,,,0%,No,3,5,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-031,International Seafood And Bait,Need Enrichment,US,,,0%,No,3,5,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-032,Guangzhou Yuanweisheng Trade,Need Enrichment,US,,,0%,No,3,4,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-033,Shenzhen Yueshi Supply Chain Manage,Need Enrichment,US,,,0%,No,3,3,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-034,Shanghai Hukas Supply Chain,Need Enrichment,US,,,0%,No,3,3,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-035,Rizhao Xingao Food Technology,Need Enrichment,US,,,0%,No,3,3,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-036,Shanghai Tongtong Food,Need Enrichment,US,,,0%,No,3,3,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-037,Rongcheng South Light Foodstuff,Need Enrichment,US,,,0%,No,3,3,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-038,Dalian Xiang Yun Food,Need Enrichment,US,,,0%,No,3,3,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-039,Kisco Us,Need Enrichment,US,,,0%,No,2,8,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-040,Izi,Need Enrichment,US,,,0%,No,2,5,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-041,Saigon Food Joint Stock,Need Enrichment,US,,,0%,No,2,4,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-042,Trung Son Seafood Processing Jsc,Need Enrichment,US,,,0%,No,2,2,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-043,Fuqing Xinderun Food,Need Enrichment,US,,,0%,No,2,2,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-044,Long Huynh Trade And Development,Need Enrichment,US,,,0%,No,2,2,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-045,The Market St Thomas,Need Enrichment,US,,,0%,No,2,2,PT Bahari Makmur Sejati (BMS),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-046,The Market St Croix,Need Enrichment,US,,,0%,No,2,2,PT Bahari Makmur Sejati (BMS),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-047,Quang Hieu Foods,Need Enrichment,US,,,0%,No,1,18,PT Bumi Menara Internusa (BMI); Bumi Menara Internusa,-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-048,Pt Bumi Menara Internusa,Need Enrichment,US,,,0%,No,1,9,PT Bumi Menara Internusa (BMI); PT Bahari Makmur Sejati (BMS),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-049,Tsukiji Kanisho,Need Enrichment,US,,,0%,No,1,8,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-050,Trung Son Long An,Need Enrichment,US,,,0%,No,1,7,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-051,Optimize Integration Group,Need Enrichment,US,,,0%,No,1,6,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-052,Pasapesca S A,Need Enrichment,US,,,0%,No,1,5,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-053,Trans Pacific Seafood,Need Enrichment,US,,,0%,No,1,2,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-054,Manet Import S L,Need Enrichment,US,,,0%,No,1,2,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-055,Dalian Tongzhao International Trade,Need Enrichment,US,,,0%,No,1,2,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-056,Million Far East,Need Enrichment,US,,,0%,No,1,1,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-057,Nettuno Alimentari S P A,Need Enrichment,US,,,0%,No,1,1,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-058,Tungkong Seafood Ice,Need Enrichment,US,,,0%,No,1,1,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-059,Little Bay Lobster,Need Enrichment,US,,,0%,No,1,1,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-060,Massy Stores Slu,Need Enrichment,US,,,0%,No,1,1,PT Bahari Makmur Sejati (BMS),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-061,Viciunai Ukraina,Need Enrichment,US,,,0%,No,0,112,PT Bumi Menara Internusa (BMI); Bumi Menara Internusa,-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-062,Bahamas Food Services,Need Enrichment,US,,,0%,No,0,53,PT Bahari Makmur Sejati (BMS),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-063,Donggang Defeng Foodstuff,Need Enrichment,US,,,0%,No,0,52,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-064,Iceberg Fish,Need Enrichment,US,,,0%,No,0,42,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-065,Rizhao Rongxing,Need Enrichment,US,,,0%,No,0,41,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-066,Dandong Zhengrun Food,Need Enrichment,US,,,0%,No,0,40,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-067,Aliments Del Mar Ultracongelats,Need Enrichment,US,,,0%,No,0,30,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-068,Maruha Nichiro,Need Enrichment,US,,,0%,No,0,30,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-069,Pacific American Fish,Need Enrichment,US,,,0%,No,0,30,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-070,Mar,Need Enrichment,US,,,0%,No,0,29,PT Bumi Menara Internusa (BMI); Bumi Menara Internusa,-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-071,Next,Need Enrichment,US,,,0%,No,0,25,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-072,Beaver Street Fisheries,Ready to Blast,US,beaverstreetfisheries.com,info@beaverfish.com,80%,Yes,0,23,PT Bumi Menara Internusa (BMI); PT Bahari Makmur Sejati (BMS),-,Email verified with active MX server. Pitch ready to dispatch.
+BUYER-073,Rifitz Capital,Need Enrichment,US,,,0%,No,0,20,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-074,Rizhao Meijia Keyuan Foods,Need Enrichment,US,,,0%,No,0,18,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-075,Kyokuyo,Need Enrichment,US,,,0%,No,0,18,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-076,Weihai Boow Foods,Need Enrichment,US,,,0%,No,0,17,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-077,Mersey Seafoods,Need Enrichment,US,,,0%,No,0,16,PT Bumi Menara Internusa (BMI); Bumi Menara Internusa,-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-078,Yugmortrans,Need Enrichment,US,,,0%,No,0,16,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-079,Dalian Tianbao Green Foods,Need Enrichment,US,,,0%,No,0,12,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-080,Yantai Fubao Foodstuffs,Need Enrichment,US,,,0%,No,0,12,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-081,Klion,Need Enrichment,US,,,0%,No,0,12,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-082,Ssc,Need Enrichment,US,,,0%,No,0,11,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-083,Yantai Lumei Foodstuff,Need Enrichment,US,,,0%,No,0,10,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-084,Pesquera Quintero S A,Need Enrichment,US,,,0%,No,0,10,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-085,Cool Fish,Need Enrichment,US,,,0%,No,0,9,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-086,Yantai Longxiang Foodstuff,Need Enrichment,US,,,0%,No,0,8,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-087,Rizhao Rirong Aquatic Products,Need Enrichment,US,,,0%,No,0,8,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-088,Unit Dua Bumi Menara Inte,Need Enrichment,US,,,0%,No,0,8,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-089,Shandong Meijia Group,Need Enrichment,US,,,0%,No,0,8,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-090,Sea Harvest Seafood 2019,Need Enrichment,US,,,0%,No,0,7,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-091,Labcook Korea,Need Enrichment,US,,,0%,No,0,7,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-092,Pt Bahari Makmur Sejati,Need Enrichment,US,,,0%,No,0,6,PT Bumi Menara Internusa (BMI); PT Bahari Makmur Sejati (BMS),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-093,The Pokemon International,Need Enrichment,US,,,0%,No,0,6,PT Bahari Makmur Sejati (BMS),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-094,Nichimo,Need Enrichment,US,,,0%,No,0,5,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-095,Cabang Medan,Need Enrichment,US,,,0%,No,0,5,PT Bahari Makmur Sejati (BMS),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-096,Dalian Rifu Food,Need Enrichment,US,,,0%,No,0,4,PT Bumi Menara Internusa (BMI); Bumi Menara Internusa,-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-097,Dalian Sunshine Foods,Need Enrichment,US,,,0%,No,0,4,Bumi Menara Internusa,-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-098,What Do You Meme,Need Enrichment,US,,,0%,No,0,4,PT Bahari Makmur Sejati (BMS),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-099,Cape Seafood,Need Enrichment,US,,,0%,No,0,3,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-100,Ice Cube Cold Storage,Need Enrichment,US,,,0%,No,0,3,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-101,Bumi Menara Internusa,Need Enrichment,US,,,0%,No,0,3,Bumi Menara Internusa,-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-102,Blue Sea Products,Need Enrichment,US,,,0%,No,0,3,PT Bahari Makmur Sejati (BMS),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-103,Pt Mega Marine Pride,Need Enrichment,US,,,0%,No,0,2,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-104,Encased Products,Need Enrichment,US,,,0%,No,0,2,PT Bahari Makmur Sejati (BMS),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-105,Pt Fresh On Time Seafood,Need Enrichment,US,,,0%,No,0,1,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-106,Fresh Fish Del Ecuador Cia,Need Enrichment,US,,,0%,No,0,1,PT Bumi Menara Internusa (BMI); PT Bahari Makmur Sejati (BMS),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-107,Qingdao New Continent Refrigeration,Need Enrichment,US,,,0%,No,0,1,PT Bumi Menara Internusa (BMI),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-108,Tianjin Ronggui International,Need Enrichment,US,,,0%,No,0,1,Bumi Menara Internusa,-,Customs manifest verified. Corporate email lookup required via LinkedIn.
+BUYER-109,H&N Group,Need Enrichment,US,,,0%,No,0,1,PT Bahari Makmur Sejati (BMS),-,Customs manifest verified. Corporate email lookup required via LinkedIn.
