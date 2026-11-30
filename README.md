@@ -67,6 +67,12 @@ uv pip install -r requirements.txt
 
 ### Perintah Operasional
 
+* **Jalankan Web Console & Dashboard Blasting Interaktif:**
+  ```bash
+  python main.py dashboard
+  # Otomatis membuka http://localhost:8765 di browser
+  ```
+
 * **Eksekusi Full Pipeline (End-to-End):**
   ```bash
   python main.py run-all --limit 25

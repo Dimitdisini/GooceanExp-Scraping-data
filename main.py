@@ -55,6 +55,28 @@ def cmd_run_all(args):
     cmd_summary(args)
 
 
+def cmd_dashboard(args):
+    import webbrowser
+    import threading
+    import time
+    from engine.generate_dashboard_html import generate as generate_html
+    from dashboard_server import run_server
+
+    print("\n[PHASE 4] Synchronizing Dashboard Assets & Launching Server...")
+    generate_html()
+
+    port = args.port or 8765
+    url = f"http://localhost:{port}"
+
+    def open_browser():
+        time.sleep(0.8)
+        print(f"[*] Opening browser at {url}...")
+        webbrowser.open(url)
+
+    threading.Thread(target=open_browser, daemon=True).start()
+    run_server(port=port)
+
+
 def cmd_summary(args):
     harvested_path = DATA_DIR / "harvested_buyers.json"
     enriched_path = DATA_DIR / "enriched_buyers.json"
@@ -107,6 +129,10 @@ def main():
     # Summary
     subparsers.add_parser("summary", help="Show summary statistics of harvested buyers")
 
+    # Dashboard
+    dashboard_parser = subparsers.add_parser("dashboard", help="Launch local interactive web console & blasting tracker")
+    dashboard_parser.add_argument("--port", type=int, default=8765, help="Port to run server on (default: 8765)")
+
     # Run-all
     run_all_parser = subparsers.add_parser("run-all", help="Execute complete pipeline end-to-end")
     run_all_parser.add_argument("--limit", type=int, default=25, help="Limit number of buyers to enrich (default: 25)")
@@ -126,6 +152,8 @@ def main():
         cmd_export(args)
     elif args.command == "summary":
         cmd_summary(args)
+    elif args.command == "dashboard":
+        cmd_dashboard(args)
     elif args.command == "run-all":
         cmd_run_all(args)
 
