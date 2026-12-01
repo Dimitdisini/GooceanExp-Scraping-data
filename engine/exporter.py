@@ -26,7 +26,7 @@ from engine.email_blaster import EmailBlaster
 class Exporter:
     def __init__(self):
         self.email_engine = EmailEngine()
-        self.blaster = EmailBlaster(sender_name="Ahmad Sulthon", sender_title="Export Director")
+        self.blaster = EmailBlaster(sender_name="Ahmad Sulthon Fadh Hottob", sender_title="Director")
         self.enriched_file = DATA_DIR / "enriched_buyers.json"
         self.harvested_file = DATA_DIR / "harvested_buyers.json"
         self.csv_output = EXPORTS_DIR / "gocean_us_seafood_buyers.csv"

@@ -162,8 +162,8 @@ function getConfig_(ctrlSheet) {
     emailTier: String(vals[2][0] || 'Ready to Blast Only').trim(),
     regionFilter: String(vals[3][0] || 'ALL').trim(),
     delayMs: Number(vals[4][0]) || 5000,
-    senderName: String(vals[5][0] || 'Ahmad Sulthon').trim(),
-    senderTitle: String(vals[6][0] || 'Export Director').trim(),
+    senderName: String(vals[5][0] || 'Ahmad Sulthon Fadh Hottob').trim(),
+    senderTitle: String(vals[6][0] || 'Director').trim(),
     whatsapp: String(vals[7][0] || '+62 821 2345 1174').trim(),
     comproUrl: String(vals[10][0] || '').trim(),
     catalogUrl: String(vals[11][0] || '').trim(),
@@ -230,7 +230,7 @@ function buildGoceanEmail_(company, region, commodities, suppliers, cfg, hasAtta
     closingLine +
     'Best regards,\n' +
     cfg.senderName + '\n' +
-    cfg.senderTitle + ' | Gocean Export (PT. Empat Berkah Milionere)\n' +
+    cfg.senderTitle + ' | PT Empat Berkah Milionere - Gocean Export\n' +
     'Email: goceanexport@gmail.com\n' +
     'WhatsApp: ' + cfg.whatsapp + '\n' +
     'Web: https://goceanexport.com\n';

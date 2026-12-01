@@ -118,7 +118,7 @@ class EmailBlaster:
             f"or FOB/CIF pricing for upcoming containers, please reply to this email or reach us on WhatsApp.\n\n"
             f"Best regards,\n"
             f"{self.sender_name}\n"
-            f"{self.sender_title} | Gocean Export (PT. Empat Berkah Milionere)\n"
+            f"{self.sender_title} | PT Empat Berkah Milionere - Gocean Export\n"
             f"Email: {self.sender_email}\n"
             f"WhatsApp: {self.whatsapp}\n"
             f"Web: https://goceanexport.com\n"
