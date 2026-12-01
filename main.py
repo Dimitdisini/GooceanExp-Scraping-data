@@ -47,6 +47,22 @@ def cmd_export(args):
     print(f"\n[PHASE 3 COMPLETED] Ready for Google Sheets / CRM import: {csv_path}")
 
 
+def cmd_blast(args):
+    from engine.email_blaster import EmailBlaster
+    blaster = EmailBlaster(
+        sender_email=args.sender,
+        sender_name=args.name,
+        sender_title=args.title,
+    )
+    blaster.run(
+        dry_run=not args.send,
+        include_pattern=args.include_pattern,
+        limit=args.limit,
+        delay=args.delay,
+        attachments=args.attach,
+    )
+
+
 def cmd_run_all(args):
     print_banner()
     cmd_harvest(args)
@@ -126,6 +142,17 @@ def main():
     # Export
     subparsers.add_parser("export", help="Export to clean CSV and JSON")
 
+    # Blast
+    blast_parser = subparsers.add_parser("blast", help="Preview or send cold outreach emails via Gmail SMTP")
+    blast_parser.add_argument("--send", action="store_true", help="Actually send emails (default is dry-run preview)")
+    blast_parser.add_argument("--include-pattern", action="store_true", help="Include 65%% pattern-guessed emails")
+    blast_parser.add_argument("--limit", type=int, default=10, help="Max emails per run (default: 10)")
+    blast_parser.add_argument("--delay", type=float, default=8.0, help="Seconds between emails (default: 8.0)")
+    blast_parser.add_argument("--sender", type=str, default="goceanexport@gmail.com", help="Sender Gmail address")
+    blast_parser.add_argument("--name", type=str, default="Gocean Export Team", help="Sender display name")
+    blast_parser.add_argument("--title", type=str, default="Export Sales", help="Sender title")
+    blast_parser.add_argument("--attach", nargs="*", default=None, help="Optional PDF attachments")
+
     # Summary
     subparsers.add_parser("summary", help="Show summary statistics of harvested buyers")
 
@@ -150,6 +177,8 @@ def main():
         cmd_enrich(args)
     elif args.command == "export":
         cmd_export(args)
+    elif args.command == "blast":
+        cmd_blast(args)
     elif args.command == "summary":
         cmd_summary(args)
     elif args.command == "dashboard":

@@ -213,6 +213,12 @@ def generate():
           <svg class="w-3.5 h-3.5 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
           <span>Export CSV</span>
         </button>
+
+        <!-- Blast Email Button -->
+        <button onclick="openBlastModal()" class="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-md text-xs font-medium text-white bg-slate-900 hover:bg-slate-800 border border-slate-900 shadow-xs transition">
+          <svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          <span>Blast Email</span>
+        </button>
       </div>
     </header>
 
@@ -373,6 +379,17 @@ def generate():
         <div class="flex items-center justify-between">
           <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-900">Direct Sourcing Cold Pitch</span>
           <span id="drawer-email-target" class="font-mono text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded text-[11px] border border-emerald-200 font-medium">email@domain.com</span>
+        </div>
+
+        <div class="space-y-1">
+          <label class="text-[11px] font-medium text-slate-600">Pitch Angle (Sesuai Kebutuhan Buyer)</label>
+          <select id="drawer-pitch-angle" onchange="refreshDrawerPitch()" class="w-full bg-white border border-slate-200 rounded px-2.5 py-1.5 text-xs text-slate-900 focus:outline-none focus:border-slate-400">
+            <option value="auto">Auto-Matched (Recommended)</option>
+            <option value="tuna_tilapia">Tuna (Canned/Pouch/Loin) &amp; Marine Tilapia</option>
+            <option value="shrimp_va">Frozen Shrimp, Value-Added &amp; Octopus</option>
+            <option value="asia_sashimi">Asia / Japan (Sushi Ebi, Sashimi Loin, Banana Shrimp)</option>
+            <option value="followup">Follow-Up #1 (Post-Catalog)</option>
+          </select>
         </div>
 
         <div class="space-y-1">
@@ -663,28 +680,73 @@ def generate():
       // Pitch generation
       const targetEmail = buyer.primary_email || `procurement@${{buyer.website || 'seafood.com'}}`;
       document.getElementById('drawer-email-target').innerText = targetEmail;
+      document.getElementById('drawer-pitch-angle').value = 'auto';
+      refreshDrawerPitch();
 
-      const subject = `Direct Indonesian Seafood Supply (FOB/CIF) - ${{buyer.company_name}} Sourcing Allocation`;
-      const body = `Dear Procurement Team at ${{buyer.company_name}},
+      // Show drawer
+      document.getElementById('drawer-backdrop').classList.remove('hidden');
+      document.getElementById('detail-drawer').classList.remove('translate-x-full');
+    }}
 
-We noticed ${{buyer.company_name}}'s regular container imports of Frozen Vannamei Shrimp and Cephalopods from Indonesia (${{buyer.shipments_12m || 0}} FCL recorded in the past 12 months).
+    function refreshDrawerPitch() {{
+      if (!activeDrawerBuyer) return;
+      const buyer = activeDrawerBuyer;
+      const angleSel = document.getElementById('drawer-pitch-angle').value;
+      const commLow = (buyer.commodities || '').toLowerCase();
+      const regLow = (buyer.region || buyer.state || '').toLowerCase();
 
-Gocean is an Indonesian seafood exporter & trading partner based in Surabaya, connecting US direct importers with certified packing facilities (HACCP, US FDA Foreign Supplier Verification registered, BAP compliant).
+      let mode = angleSel;
+      if (mode === 'auto') {{
+        if (commLow.includes('tuna') || commLow.includes('tilapia')) mode = 'tuna_tilapia';
+        else if (regLow.includes('asia')) mode = 'asia_sashimi';
+        else mode = 'shrimp_va';
+      }}
 
-We currently have immediate container allocation for upcoming shipment cycles:
-- Frozen Vannamei Shrimp (IQF / Block, HLSO, PDTO, Raw & Cooked, sizes 16/20, 21/25, 26/30, 31/40)
-- Frozen Baby Octopus (Whole Cleaned, Flower style, Block & IQF)
-- Frozen Squid / Cuttlefish (Tubes & Tentacles)
+      const sups = buyer.indonesian_suppliers || [];
+      const hasIndSups = sups.length > 0 && !sups.join(' ').includes('Target Buyer');
+      const fcl = buyer.shipments_12m || 0;
+      const contextLine = hasIndSups && fcl > 0
+        ? `We noticed ${{buyer.company_name}} actively imports Indonesian seafood (${{fcl}} FCL recorded in the past 12 months)`
+        : hasIndSups
+          ? `We noticed ${{buyer.company_name}} sources seafood from Indonesian/global packers`
+          : `We are reaching out to ${{buyer.company_name}} regarding direct export supply from Indonesia`;
 
-Are you open to reviewing our current FOB Surabaya and CIF US West Coast / East Coast spot price schedule?
+      let subject = '';
+      let productLines = '';
+      let certFocus = 'FDA, EU Number, BRC, HACCP, GMP, MSC CoC, HALAL, OU, SEDEX, Fair Trade, GACC, and Taiwan Registration.';
 
-Best regards,
+      if (mode === 'tuna_tilapia') {{
+        subject = `Direct Indonesian Supply: Tuna (Canned/Pouch/Loin) & Tilapia for ${{buyer.company_name}}`;
+        productLines =
+          `- Canned Tuna & Aluminum Retort Pouch (Skipjack & Yellowfin, 100 MT/day capacity)\n` +
+          `- Yellowfin Tuna Loin / Steak / Saku / Cube (AAA/AA Sashimi Grade, CO / Non-CO, up to 3,000 MT/yr)\n` +
+          `- Marine Tilapia Fillet IQF (Skin-On / Skin-Off / Sashimi-treated, 60-130g)\n` +
+          `- Raw & Cooked Vannamei Shrimp IQF & Value-Added Shrimp`;
+      }} else if (mode === 'asia_sashimi') {{
+        subject = `Direct Indonesian Sashimi Tuna, Sushi/Nobashi Ebi & Wild Banana Shrimp for ${{buyer.company_name}}`;
+        productLines =
+          `- Premium Cut Vannamei: Sushi Ebi (2L/3L/4L) & Nobashi Ebi (21-25, 26-30)\n` +
+          `- Frozen Wild-Caught Banana Shrimp (Fenneropenaeus merguiensis, Grade A/B) & Black Tiger\n` +
+          `- Yellowfin Tuna Loin / Saku / Steak (AAA/AA Sashimi Grade) & Sashimi-treated Tilapia Fillet\n` +
+          `- Value-Added: Ebi Fry, Shrimp Gyoza, Shrimp Wonton, Tempura Prawn`;
+      }} else if (mode === 'followup') {{
+        subject = `Follow-Up: Gocean Export Specifications & FOB/CIF Allocation for ${{buyer.company_name}}`;
+        productLines =
+          `- Tuna Line: Canned Tuna, Retort Pouch (100 MT/day), Yellowfin Loin/Saku (3,000 MT/yr)\n` +
+          `- Shrimp Line: Raw/Cooked Vannamei IQF (25 MT/day), Black Tiger, Wild Banana Shrimp\n` +
+          `- Value-Added & Tilapia: Tempura, Ebi Fry, Breaded Shrimp, Gyoza, Marine Tilapia Fillet, Octopus`;
+      }} else {{
+        subject = `Direct Indonesian Frozen Shrimp, Value-Added & Octopus Supply for ${{buyer.company_name}}`;
+        productLines =
+          `- Frozen Vannamei Shrimp IQF (HOSO, HLSO, PDTO, PND, Cooked CPDTO/CPND, up to 25 MT/day)\n` +
+          `- Frozen Black Tiger (Penaeus monodon) & Wild-Caught Banana Shrimp\n` +
+          `- Value-Added Shrimp (Tempura Prawn, Ebi Fry, Breaded Butterfly/Coconut, Skewers, Gyoza)\n` +
+          `- Frozen Octopus (Whole, Flower, Ball Type, Grade A) & Yellowfin Tuna Loin / Canned Tuna`;
+      }}
 
-Dimitri Ahmad
-Head of Sourcing & Trade Desk | Gocean Export
-Surabaya, Indonesia
-Email: dimitri@gocean.id
-Website: https://gocean.id`;
+      const body = mode === 'followup'
+        ? `Dear ${{buyer.company_name}} Procurement Team,\n\nFollowing up on our previous note regarding direct Indonesian seafood supply from Gocean Export (PT. Empat Berkah Milionere).\n\nIf you are planning Q1/Q2 container allocations (20ft/40ft FCL & Reefer, FOB/CFR/CIF), we can share updated specs and spot pricing for:\n${{productLines}}\n\nCertifications: ${{certFocus}}\n\nPlease let us know which items and sizes match your current buying schedule.\n\nBest regards,\n\nDimitri Ahmad\nExport Director | Gocean Export (PT. Empat Berkah Milionere)\nBitung & Jakarta Factories | Bandar Lampung Office\nEmail: goceanexport@gmail.com\nWhatsApp: +62 821 2345 1174\nWeb: https://goceanexport.com`
+        : `Dear ${{buyer.company_name}} Procurement Team,\n\n${{contextLine}}. We are Gocean Export (PT. Empat Berkah Milionere), an Indonesian seafood processor and exporter operating facilities in Bitung (North Sulawesi) and Jakarta.\n\nOur core export lines (20ft/40ft FCL & Reefer, FOB / CFR / CIF):\n${{productLines}}\n\nCertifications & Compliance:\n${{certFocus}}\n\nWe currently supply retail and foodservice buyers across Canada, the UK, EU, Australia, Japan, and ASEAN. If you are open to reviewing specifications or FOB/CIF pricing for upcoming containers, please reply to this email or reach us on WhatsApp and we will send our full Product Catalog and Company Profile.\n\nBest regards,\n\nDimitri Ahmad\nExport Director | Gocean Export (PT. Empat Berkah Milionere)\nEmail: goceanexport@gmail.com\nWhatsApp: +62 821 2345 1174\nWeb: https://goceanexport.com`;
 
       document.getElementById('drawer-subject').value = subject;
       document.getElementById('drawer-body').value = body;
@@ -692,10 +754,6 @@ Website: https://gocean.id`;
       const recipient = buyer.primary_email || '';
       const mailtoUrl = `mailto:${{encodeURIComponent(recipient)}}?subject=${{encodeURIComponent(subject)}}&body=${{encodeURIComponent(body)}}`;
       document.getElementById('drawer-mailto-link').href = mailtoUrl;
-
-      // Show drawer
-      document.getElementById('drawer-backdrop').classList.remove('hidden');
-      document.getElementById('detail-drawer').classList.remove('translate-x-full');
     }}
 
     function closeDrawer() {{
@@ -782,9 +840,120 @@ Website: https://gocean.id`;
 
     // Close drawer on Escape key
     document.addEventListener('keydown', (e) => {{
-      if (e.key === 'Escape') closeDrawer();
+      if (e.key === 'Escape') {{
+        closeDrawer();
+        closeBlastModal();
+      }}
     }});
+
+    function openBlastModal() {{
+      document.getElementById('blastModal').classList.remove('hidden');
+      document.getElementById('blastOutput').classList.add('hidden');
+      document.getElementById('blastOutput').textContent = '';
+    }}
+
+    function closeBlastModal() {{
+      document.getElementById('blastModal').classList.add('hidden');
+    }}
+
+    async function triggerBlast(isDryRun) {{
+      const senderName = document.getElementById('blastSenderName').value.trim() || 'Gocean Export Team';
+      const senderTitle = document.getElementById('blastSenderTitle').value.trim() || 'Export Sales';
+      const appPassword = document.getElementById('blastAppPassword').value.trim();
+      const limit = parseInt(document.getElementById('blastLimit').value, 10) || 10;
+      const includePattern = document.getElementById('blastIncludePattern').checked;
+      const outEl = document.getElementById('blastOutput');
+      const sendBtn = document.getElementById('btnSendBlast');
+
+      if (!isDryRun && !appPassword) {{
+        outEl.classList.remove('hidden');
+        outEl.textContent = 'Error: Masukkan Google App Password (16 digit) untuk goceanexport@gmail.com.';
+        return;
+      }}
+
+      outEl.classList.remove('hidden');
+      outEl.textContent = isDryRun ? 'Generating preview...' : 'Sending emails via Gmail SMTP...';
+      sendBtn.disabled = true;
+
+      try {{
+        const resp = await fetch('/api/blast', {{
+          method: 'POST',
+          headers: {{ 'Content-Type': 'application/json' }},
+          body: JSON.stringify({{
+            dry_run: isDryRun,
+            sender_name: senderName,
+            sender_title: senderTitle,
+            app_password: appPassword,
+            limit: limit,
+            include_pattern: includePattern
+          }})
+        }});
+        const data = await resp.json();
+        if (!resp.ok || data.error) {{
+          outEl.textContent = 'Error: ' + (data.error || 'Request failed');
+        }} else if (data.dry_run) {{
+          const lines = (data.previews || []).map((p, idx) => `${{idx+1}}. [${{p.id}}] ${{p.to}} | ${{p.subject}}`);
+          outEl.textContent = `Preview Ready (${{data.count}} targets matched, showing ${{lines.length}}):\\n` + lines.join('\\n');
+        }} else {{
+          outEl.textContent = `Blast Selesai. Terkirim: ${{(data.sent || []).length}} | Gagal: ${{(data.failed || []).length}}`;
+          await syncData();
+        }}
+      }} catch (err) {{
+        outEl.textContent = 'Network error: ' + err.message;
+      }} finally {{
+        sendBtn.disabled = false;
+      }}
+    }}
   </script>
+
+  <!-- Blast Email Modal -->
+  <div id="blastModal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 backdrop-blur-[1px] p-4">
+    <div class="bg-white border border-slate-200 rounded-lg shadow-xl w-full max-w-lg overflow-hidden">
+      <div class="px-5 py-3.5 border-b border-slate-200 flex items-center justify-between">
+        <div>
+          <h3 class="text-sm font-semibold text-slate-900">Blast Email Outreach (Gocean Export)</h3>
+          <p class="text-[11px] text-slate-500">Sender: goceanexport@gmail.com (Gmail SMTP SSL)</p>
+        </div>
+        <button onclick="closeBlastModal()" class="text-slate-400 hover:text-slate-700 text-xs font-medium px-2 py-1">Close</button>
+      </div>
+      <div class="p-5 space-y-3.5 text-xs">
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-[11px] font-medium text-slate-600 mb-1">Nama PIC</label>
+            <input id="blastSenderName" type="text" value="Dimitri Ahmad" class="w-full border border-slate-200 rounded px-2.5 py-1.5 text-slate-900 focus:outline-none focus:border-slate-400">
+          </div>
+          <div>
+            <label class="block text-[11px] font-medium text-slate-600 mb-1">Jabatan</label>
+            <input id="blastSenderTitle" type="text" value="Export Director" class="w-full border border-slate-200 rounded px-2.5 py-1.5 text-slate-900 focus:outline-none focus:border-slate-400">
+          </div>
+        </div>
+        <div>
+          <label class="block text-[11px] font-medium text-slate-600 mb-1">Google App Password (goceanexport@gmail.com)</label>
+          <input id="blastAppPassword" type="password" placeholder="xxxx xxxx xxxx xxxx" class="w-full border border-slate-200 rounded px-2.5 py-1.5 text-slate-900 focus:outline-none focus:border-slate-400">
+        </div>
+        <div class="grid grid-cols-2 gap-3 items-center">
+          <div>
+            <label class="block text-[11px] font-medium text-slate-600 mb-1">Batch Limit</label>
+            <select id="blastLimit" class="w-full border border-slate-200 rounded px-2.5 py-1.5 text-slate-900 bg-white">
+              <option value="5">5 buyers</option>
+              <option value="10" selected>10 buyers</option>
+              <option value="20">20 buyers (All Ready)</option>
+              <option value="54">54 buyers</option>
+            </select>
+          </div>
+          <label class="flex items-center space-x-2 pt-4 cursor-pointer">
+            <input id="blastIncludePattern" type="checkbox" class="rounded border-slate-300 text-slate-900">
+            <span class="text-slate-700">Ikutkan 65% Pattern</span>
+          </label>
+        </div>
+        <pre id="blastOutput" class="hidden bg-slate-50 border border-slate-200 rounded p-3 text-[11px] text-slate-700 max-h-40 overflow-y-auto whitespace-pre-wrap"></pre>
+      </div>
+      <div class="px-5 py-3 bg-slate-50 border-t border-slate-200 flex items-center justify-end space-x-2">
+        <button onclick="triggerBlast(true)" class="px-3 py-1.5 rounded text-xs font-medium text-slate-700 bg-white border border-slate-200 hover:bg-slate-100">Preview (Dry Run)</button>
+        <button id="btnSendBlast" onclick="triggerBlast(false)" class="px-3.5 py-1.5 rounded text-xs font-medium text-white bg-slate-900 hover:bg-slate-800">Send Blast Now</button>
+      </div>
+    </div>
+  </div>
 </body>
 </html>'''
 

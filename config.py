@@ -88,7 +88,11 @@ NON_BUYER_KEYWORDS = [
     "maersk", "msc", "hapag-lloyd", "cma cgm", "cosco", "ocean network express",
     "evergreen", "yang ming", "kuehne + nagel", "dhl", "expeditors",
     "ch robinson", "schenker", "freight", "logistics", "forwarding", "shipping lines",
-    "missing in source", "to order", "to the order of", "customs broker"
+    "missing in source", "to order", "to the order of", "customs broker",
+    "steel", "finance", "capital", "leasing", "credit", "forest products",
+    "federal signal", "hanwa", "pokemon", "what do you meme", "optimize integration",
+    "kisco", "cold storage", "refrigeration",
+    "bumi menara", "bahari makmur", "mega marine", "fresh on time", "baramuda", "cabang medan"
 ]
 
 # Keywords for Identifying Procurement Decision Makers on Corporate Websites

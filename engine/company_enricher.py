@@ -22,7 +22,8 @@ if str(BASE_DIR) not in sys.path:
 from config import (
     USER_AGENTS,
     DATA_DIR,
-    PROCUREMENT_KEYWORDS
+    PROCUREMENT_KEYWORDS,
+    NON_BUYER_KEYWORDS
 )
 
 
@@ -209,7 +210,14 @@ class CompanyEnricher:
         with open(self.harvested_file, "r", encoding="utf-8") as f:
             buyers = json.load(f)
 
-        target_buyers = buyers[:limit] if limit else buyers
+        def _is_valid_seafood_buyer(name: str) -> bool:
+            clean = (name or "").lower().strip()
+            if len(clean) <= 3 or clean.startswith("pt "):
+                return False
+            return not any(kw in clean for kw in NON_BUYER_KEYWORDS)
+
+        filtered_buyers = [b for b in buyers if _is_valid_seafood_buyer(b.get("company_name", ""))]
+        target_buyers = filtered_buyers[:limit] if limit else filtered_buyers
         enriched_list = []
 
         print(f"\n[*] Starting enrichment for {len(target_buyers)} buyers...")

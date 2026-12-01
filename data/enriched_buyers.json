@@ -19,10 +19,16 @@
     ],
     "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
     "country": "United States",
-    "address": "",
+    "address": "2025 1St Ave, Ste 200, Seattle, Wa 98121, Us",
     "website": "aquastar.com",
     "phone": "",
-    "product_sample": [],
+    "product_sample": [
+      "Frozen Shrimp Frozen Cooked Shrimp Aqua Star Purchase Bms Farmed Product Indonesia Netto Reefer Temperature Degrees Celsius, Frozen Shrimp Aqua Star B",
+      "Publix Brand Reefer Sge Frozen Vannamei White Iqf Quick Peel Shrimp Publix Brand Pack Sgepl Usa Ddp Miami Usa Nett, Sge Frozen Seafood White Pdto Shri",
+      "Frozen Shrimp Brand Mark Publix Brand Bmi Nett Weig Transported Refrigerate Point Minus Degrees Celcius Setting Temperature Minus Degrees Celcius Ship",
+      "Forzen Shrimp, Frozen Shrimp Bmi Are Transported Refrigerated Point Minus Degrees Celsius Settin Temperature Minus Deg Rees Celsius Importer Ecord Bum",
+      "Por Frozen Shrimp Vannamei Raw Pnd Tail Iqf Vannamei Raw Pnd Tail Off Iqf Hidden Bay Brand Nett Cargo Stowed Refrigerated Requested Carrying Temperatu"
+    ],
     "extracted_emails": [
       "feedback@aquastar.com"
     ],
@@ -50,15 +56,22 @@
     ],
     "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
     "country": "United States",
-    "address": "",
+    "address": "1 Highliner Ave 4316865, Portsmouth, Nh 03801, Us",
     "website": "highliner.com",
     "phone": "",
-    "product_sample": [],
-    "extracted_emails": [
-      "feedback@highliner.com",
-      "section0-hero@2x.png"
+    "product_sample": [
+      "Frozen Fillets Frozen Southern Blue Whiting Fillets Hscd Fish Fillet Meat Fre Chi Fro Haddock Melanogrammus Aeglefinus Please Note Quantity Cargo Are ",
+      "Plts Slac Frozen Cod Haddock Smoked Salmon, Lcl Fcl Reefer Conatiner Frozen Cod Hfs Brd Fld Flt Hfs Brd Fld Flt Hlf Pub Btr Cod Flt Tuesday July Loads",
+      "Frozen Fish Purchase Are Transported Refrigerated Point Minus Degrees Celcius Setting Temperature Minus Degrees Celcius Ship Unit Temperature Recorder",
+      "Frozen Cooked Vegetable Gyoza Vegetable Cargo Stowed Refrigerated Requested Carrying Temperature Minus Twenty Degrees Celsius Scac Banq Ams, Frozen Pa",
+      "Frozen Vegan Thai Green Curry Tofu Sheets Vegetables Jasmine Rice Trader Joe Brand Farm Raised Product Thailand Full Name Address Packer Andaman Seafo"
     ],
-    "contact_pages": []
+    "extracted_emails": [
+      "feedback@highliner.com"
+    ],
+    "contact_pages": [],
+    "region": "US",
+    "target_commodities": "Frozen Tilapia Fillets, Shrimp & Value-Added Seafood"
   },
   {
     "company_name": "Lawrence Wholesale",
@@ -78,10 +91,16 @@
     ],
     "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
     "country": "United States",
-    "address": "",
-    "website": "lawrencewholesale.com",
+    "address": "4353 Exchange Ave, Vernon, Ca 90058, Us",
+    "website": "lwllc.com",
     "phone": "",
-    "product_sample": [],
+    "product_sample": [
+      "Frozen Boneless Seasoned Beef Weigth Mgap Dua Ncm Marks, Frozen Boneless Seasoned Beef Ncm Marks Frozen Boneless Beef Ncm Marks Carto Weigh Uymvd, Fro",
+      "Master Indian Frozen Headless Vannamei Block Shrimps Tarax Brand Csnett Falcon Importer Record Place Delivery Final Destination Los Angeles Usa Falcon",
+      "Frozen Pork Belly, Frozen Pork Pounds Frozen Pork Belly Less Single Rib Shippingmark Nett, Pounds Frozen Pork Belly Rind Shippingmark Sales Nett Thc D",
+      "Frozen Beef Meats Frozen Goat Cuts Frozen Lamb Cuts Tot Pkgs Destination Charges Cargo Stowed Refrigerated Sat Requested Carrying Temperatuof Degrees ",
+      "Frozen Boneless Beef Frozen Boneless Beef Agreement Due Ruc Satel Ncm Sif Exp Wooden Applicable, Frozen Boneless Beef Knk Weig Abroa Paid Nyc Weston S"
+    ],
     "extracted_emails": [
       "hello@lwllc.com"
     ],
@@ -108,10 +127,16 @@
     ],
     "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
     "country": "United States",
-    "address": "",
+    "address": "300 Frank W Burr Blvd, Teaneck, Nj 07666, Us",
     "website": "easternfish.com",
     "phone": "",
-    "product_sample": [],
+    "product_sample": [
+      "Cargo Stowed Refrigerated Sthe Requested Carrying Temperature Degrees Celsius Frozen Haddock Fillets Temp Vent Closed, Frozen Scallops, Frozen Pollock",
+      "Shrimps Prawns Frozen Frozen Shrimp, Frozen Shrimp Publix Brand Netto That Product Stowed Refrigerated Degrees Celsius Shipped Board From Tanjung Prio",
+      "Raw Frozen Headless Shell Easy Peel Vannamei Shrimps Iqf Packed Brand Sail Scientific Name Litopenaeus Vannamei Cargo Stowed Refrigerated Requested Ca",
+      "Seapak Brand Frozen Cooked Shrimp Spring Rolls Sweet Thai Chilli Sauce Harmonized Emailmjacobseneasternfish, Seapak Brand Frozen Fully Cooked Breaded ",
+      "Cargo Stowed Refrigerated Sat Requested Carrying Temperatu Degrees Celsius Frozen Shrimps, Frozen Seafood Frozen Cooked Pto Vannamei Shrimp Ring Sail "
+    ],
     "extracted_emails": [
       "seafood@easternfish.com"
     ],
@@ -138,56 +163,16 @@
     ],
     "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
     "country": "United States",
-    "address": "",
+    "address": "1912 E Vernon Ave, Ste 100, Vernon, Ca 90058, Us",
     "website": "tbfish.com",
     "phone": "",
-    "product_sample": [],
-    "extracted_emails": [],
-    "contact_pages": []
-  },
-  {
-    "company_name": "Hanwa Steel Service Mexicana",
-    "buyer_slug": "hanwa-steel-service-mexicana",
-    "shipments_12m": 103,
-    "total_shipments": 513,
-    "indonesian_suppliers": [
-      "PT Bumi Menara Internusa (BMI)"
+    "product_sample": [
+      "Frozen Shrimp Proforma Tbf Nett Are Transported Refrigerated Point Minus Degrees Celcius Setting Temperature Minus Degrees Celcius Door Delivery Servi",
+      "Dok Idsub Peb Frozen Shrimp Proforma Tbf Nett Cargo Stowed Refrigerated Sat Requested Carrying Temperatuof Degrees Celsius Also Party Tampa Bay Fisher",
+      "Purchase Frozen Shrimp Reat Catch Brand Weig Netto, Purchase Frozen Shrimp Hef Brand Grosss Weig Netto, Frozen Raw Shrimp, Purchase Frozen Raw Hrimp E",
+      "Dok Idpnj Peb Cargo Stowed Refrigerated Sat Requested Carrying Temperatuof Degrees Celsius Frozen Shrimp Proforma Tbf Tbf Vii Nett Are Transported Ref",
+      "Frozen Rimp Fish Heb Iqf Raw Peel White Shrimp Litopenaeus Vannamei Pack Ing Great Cat Brand Temper Ature Recorder Adtm Setting Temperature Ddp Port A"
     ],
-    "hs_codes": [
-      "030614",
-      "030616",
-      "030613",
-      "030617"
-    ],
-    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
-    "country": "United States",
-    "address": "",
-    "website": "",
-    "phone": "",
-    "product_sample": [],
-    "extracted_emails": [],
-    "contact_pages": []
-  },
-  {
-    "company_name": "Hanwa American",
-    "buyer_slug": "hanwa-american",
-    "shipments_12m": 69,
-    "total_shipments": 1166,
-    "indonesian_suppliers": [
-      "PT Bumi Menara Internusa (BMI)"
-    ],
-    "hs_codes": [
-      "030614",
-      "030616",
-      "030613",
-      "030617"
-    ],
-    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
-    "country": "United States",
-    "address": "",
-    "website": "",
-    "phone": "",
-    "product_sample": [],
     "extracted_emails": [],
     "contact_pages": []
   },
@@ -206,10 +191,16 @@
     ],
     "manifest_source": "importyeti.com/company/pt-bahari-makmur-sejati",
     "country": "United States",
-    "address": "",
-    "website": "southwindfish.com",
+    "address": "20644 Fordyce Ave 9081, Long Beach, Ca 90810, Us",
+    "website": "newportshipping.co.i",
     "phone": "",
-    "product_sample": [],
+    "product_sample": [
+      "Dok Idjkt Peb Cargo Stowed Refrigerated Requested Carrying Temperatu Degrees Celsius Frozen Raw Shrimp Reference Bms Lot Netto Also Rod International ",
+      "Frozen Tilapia Fillets Does Solid Wood Degrees Centigrade Reference Mha, Cargo Stowed Refrigerated Sthe Requested Carrying Temperature Degrees Celsius",
+      "Cargo Stowed Refrigerated Sthe Requested Carrying Temperature Degrees Celsius Cargo Stowed Refrigerated Minus Degrees Celsius Raw Iqf Peeled Deveined ",
+      "Cntr Mast Raw Frozen Peel Deveined Tail Off Vanna Mei Shrimps Iqf Brand Cert Ifresh Scientific Name Lito Penaeus Vannamei Iec Aapfn Ontract Ight Prepa",
+      "Frozen Tilapia Fillets Reference Hxi Stored Transported Reefer Setted Minus Degrees Celsius Solid Wood Pre Paid, Said Ntain Frozen Tilapia Fillets Ref"
+    ],
     "extracted_emails": [],
     "contact_pages": []
   },
@@ -229,10 +220,16 @@
     ],
     "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
     "country": "United States",
-    "address": "",
+    "address": "400 Skokie Blvd, Ste 110, Northbrook, Il 60062, Us",
     "website": "censea.com",
     "phone": "",
-    "product_sample": [],
+    "product_sample": [
+      "Frozen Shrimp Three Thousand Two Hundred Fifty Only Indonesian Iqf Vannamei White Shrimp Censea Brand All Priced Dollars Cfr York Usa Fda Reg Shipped ",
+      "Iqf Cooked Peeled Deveined Tail Off White Shrimp, Frozen Shrimp Frozen Shrimp Iqf Raw Peeled Deveined Tail White Shrimp Under Printed Brand Censea Sci",
+      "Frozen Shrimp Vananmei Raw Peeled Iqf Censea Brand Nett Cargo Stowed Refrigerated Requested Carrying Temperature Minus Twenty Five Degrees Celsius, Fr",
+      "Thailand Iqf Cooked Tail Off Vannamei White Shrimp, Purchase Thailand Iqf Vannamei White Shrimp Censea Brand Packed Raw Tail Off Cooked Tail Off Usfda",
+      "Raw Frozen Peeled Deveinedtail Vannamei Shrimps Packed Brand Censea, Cooked Frozen Peeled Deveined Tail Off Vannamei Iqf Shrimps Packed Brand Censea S"
+    ],
     "extracted_emails": [
       "hello@censea.com"
     ],
@@ -241,59 +238,6 @@
       "https://censea.com/contact",
       "https://censea.com/blog/the-truth-about-frozen-seafood-myth-vs-fact"
     ]
-  },
-  {
-    "company_name": "Federal Signal",
-    "buyer_slug": "federal-signal",
-    "shipments_12m": 21,
-    "total_shipments": 193,
-    "indonesian_suppliers": [
-      "PT Bumi Menara Internusa (BMI)"
-    ],
-    "hs_codes": [
-      "030614",
-      "030616",
-      "030613",
-      "030617"
-    ],
-    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
-    "country": "United States",
-    "address": "",
-    "website": "federalsignal.com",
-    "phone": "",
-    "product_sample": [],
-    "extracted_emails": [
-      "IHudson@federalsignal.com"
-    ],
-    "contact_pages": [
-      "https://www.federalsignal.com/leadership",
-      "https://federalsignal.com//6860826.hs-sites.com/contact-us"
-    ]
-  },
-  {
-    "company_name": "White Oak Commercial Finance",
-    "buyer_slug": "white-oak-commercial-finance",
-    "shipments_12m": 15,
-    "total_shipments": 640,
-    "indonesian_suppliers": [
-      "PT Bumi Menara Internusa (BMI)",
-      "PT Bahari Makmur Sejati (BMS)",
-      "Bahari Makmur Sejati"
-    ],
-    "hs_codes": [
-      "030614",
-      "030616",
-      "030613",
-      "030617"
-    ],
-    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
-    "country": "United States",
-    "address": "",
-    "website": "whiteoakcommercialfinance.com",
-    "phone": "",
-    "product_sample": [],
-    "extracted_emails": [],
-    "contact_pages": []
   },
   {
     "company_name": "Seattle Shrimp & Seafood",
@@ -311,15 +255,18 @@
     ],
     "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
     "country": "United States",
-    "address": "",
-    "website": "seattleshrimp.com",
+    "address": "Buffalo, Ny 14205, Us",
+    "website": "seattleshrimp.",
     "phone": "",
-    "product_sample": [],
+    "product_sample": [
+      "Master Raw Frozen Peeled Veined Tail Vannamei Shrimps Iqf Brand Ocean Ift Oss Ddp Chicago Usa Fda Itc Shipping Bill Manufacturer Processing Veerabhadr",
+      "Raw Frozen Tail Off Vannamei Shrimps Iqf Arton Litopenaeus Vannamei Brand Ocean Gift Frozen Nvoice Bmripl Delivery Terms Ddp Chicago Usa Importer Reco",
+      "Vannamei Shrimps Iqf Raw Frozen Peeled Deveined Tail Off Vannamei Shrimps Iqf Brand Ocean Gift Bap Farm Raised Less Than Moisture Species Litopenaeus ",
+      "Frozen Srimp, Vannamei Raw Tail Iqf Shrimpnw Kgsgw Kgsintended Connecting Vesselby Cma Cgm Adromeda Tujze Maat Singaporeshipped Board Press Makalu Nat",
+      "Frozen Shrimp Vannamei Raw Pnd Tail Off Iqf, Frozen Shrimp Frozen Shrimp Vannamei Raw Tail Iqf Deep Cut Attn Sarah Morelan Reefer Temperature Degrees "
+    ],
     "extracted_emails": [],
-    "contact_pages": [
-      "https://seattleshrimp.com/page/about-us",
-      "https://seattleshrimp.com/page/contact-us"
-    ]
+    "contact_pages": []
   },
   {
     "company_name": "Monarch Trade",
@@ -337,10 +284,16 @@
     ],
     "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
     "country": "United States",
-    "address": "",
-    "website": "monarch-trade.com",
+    "address": "Buffalo, Nd 58011, Us",
+    "website": "monarchllc.com",
     "phone": "",
-    "product_sample": [],
+    "product_sample": [
+      "Frozen Tilapia Fillets Farm Raised States That Solid Wood Temperature Fresh Air Exchange Rate Cubicmeterperhour Cubicfeetperminute, Frozen Golden Pomp",
+      "Frozen Indonesia Shrimp Cargo Stowed Refrigerated Carrying Temperature Degrees Celsius, Dok Idjkt Peb Frozen Indonesia Shrimp Cargo Stowed Refrigerate",
+      "Frozen Tilapia Fillet Farm Raised Car, Frozen Tilapia Fillet Farm Raised States That Solid Wood Temperature Fresh Air Exchange Rate Cubicmeterperhour ",
+      "Artificial Flowers Solid Wood, Corner Bumper, Handrail, Digital Piano, Jewelry Tray",
+      "Frozen Raw Peeled Deveined Tail Off Rpd White Shrimp Iqf Specie Penaeus Vannamei Thailand Brand Nobrand Monarch Trading Stowed Refrigerated Setat Temp"
+    ],
     "extracted_emails": [],
     "contact_pages": []
   },
@@ -359,10 +312,16 @@
     ],
     "manifest_source": "importyeti.com/company/pt-bahari-makmur-sejati",
     "country": "United States",
-    "address": "",
+    "address": "200 Center St, El Segundo, Ca 90245, Us",
     "website": "seafoodmanagement.com",
     "phone": "",
-    "product_sample": [],
+    "product_sample": [
+      "Frozen Raw Shrimp Frozen Raw Shrimp Purchase Netto Export Peb Cargo Stowed Reefer Requested Carrying Temperature Degrees Celsius, Frozen Raw Shrimp Pu",
+      "Fcl Reefer Frozen Shrimp Frozen Headless Shell Black Tiger Shrimp Penaeus Monodon Pacific Fusion Brand Aqua Culture Packed Blocks Master Fda Regn Ship",
+      "Frozen Raw Shrimp Frozen Raw Shrimp Purchase Netto Export Peb Cargo Stowed Reefer Requested Carrying Temperature Degrees Celsius Also Gourmetfusionfoo",
+      "Frozen Raw Shrimp Frozen Raw Shri Purchase Sms Netto Export Peb Cargo Stowed Reefer Requested Carrying Temperature Degrees Celsius, Frozen Raw Shrimp ",
+      "Headon Shellon Freshwater Shrimp, Frozen Shrimp"
+    ],
     "extracted_emails": [],
     "contact_pages": []
   },
@@ -382,17 +341,2170 @@
     ],
     "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
     "country": "United States",
-    "address": "",
+    "address": "267 Cobequid Road Suite 100 Lowersa Ckville Ns B4C 4E6 Sackville New York Us",
     "website": "fisherkingseafoods.com",
     "phone": "",
-    "product_sample": [],
+    "product_sample": [
+      "Frozen Scallop Adductors Japan, Frozen Scallop Adductorsdata Logger, Frozen Scallop Adductors Latin Name Patinopectenyessoensis Data Loggerhs, Frozen ",
+      "Fcl Fcl Stc Cooked Frozen Snow Crab Psd Shipped Board Tukuma Arctica Aarhus Destination Taunton Usa Shipped Board Transporttemp Minus Degr Cel Fcl Fcl",
+      "Master Frozen Shrimp Vannamei White Vannamei Sushi Ebi White Vannamei Nobashi Ebi Cargo Stowed Refrigerated Requested Carrying Temperature Minus Twent",
+      "Fcl Fcl Stc Frozen Snow Crab Sections Nova Cold Store Constitution Drive Taunton, Fcl Fcl Stc Lot Frozen Foodstuff Nova Cold Store Constitution Drive ",
+      "Reefer Frozen Scallop Adductors Latin Name Patinopecten Yessoensis Japan Effected Refrigerated Minus Degrees Celcius Colder Received November, Reefer "
+    ],
     "extracted_emails": [
+      "duan@fisherkingseafoods.com",
       "sales@fisherkingseafoods.com",
       "john@fisherkingseafoods.com",
-      "duan@fisherkingseafoods.com"
+      "BArtboard-1@4.167x.png"
     ],
     "contact_pages": [
       "https://www.fisherkingseafoods.com/contact-us/"
     ]
+  },
+  {
+    "company_name": "Ocean Seafood",
+    "buyer_slug": "ocean-seafood",
+    "shipments_12m": 11,
+    "total_shipments": 28,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "Scottville, Mi 49454, Us",
+    "website": "oceanseafood.ca",
+    "phone": "",
+    "product_sample": [
+      "Frozen Seafoods Product, Frozen Seafoods Molluscs Cuttle Fis, Reefer Cntr Frozen Seafoods Kpf Fcl Fcl Cargo Stowed Refrigerated Requested Carrying Tem",
+      "Raw Frozen Pacific White Shrimp Gjf Sin Temp Vent Closed Refeer Cargo Solid Wood, Raw Frozen Pacific White Shrimp Gjf Solid Wood, Raw Frozen Pacific W",
+      "Raw Frozen Pacific White Shrimp Gjf Temp Vent Closed Refeer Cargo Solid Wood, Cargo Stowed Refrigerated Sthe Requested Carrying Temperature Degrees Ce",
+      "Frozen Octopus Cooked Tentacles All Loaded Datalogger Additional Ize Thc Destination Destination Cuc Spd, Pulpo Congelado Temperatura Ventilay Humedad",
+      "Reefer Sacks Frozen Cooked Shell Prawns Frozen Cooked Shell Prawns Ttl Ttl Ttl Cers, Frozen Cooked Shell Prawns Temp Log Pnnqmv Cers, Frozen Cooked Sh"
+    ],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Fishy Vietnam",
+    "buyer_slug": "fishy-vietnam",
+    "shipments_12m": 8,
+    "total_shipments": 16,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "No 621/1 National Route 1A Quarter 3 Linh Xuan Ward Thu Duc City Ho Chi Minh City Vietnam Ho Chi M",
+    "website": "",
+    "phone": "",
+    "product_sample": [
+      "Cargo Stowed Refrigerated Sthe Requested Carrying Temperature Degrees Celsius Frozen Cooked Whelk Shell Buccinum Undatum Fishy Gmail Phone, Cargo Stow",
+      "Frozen Seafood Cargo Stowed Refrigerated Sat Requested Carrying Temperatuof Degrees Celsius Frozen Iqf Arctic Surf Clam Frozen Iqf Arctic Surf Clam Ar",
+      "Frozen Wild Cut Black Cod Each Product Cers Temperature Fresh Air Exchange Rate Cubicmeterperhour Cubicfeetperminute",
+      "Frozen Arctic Surf Clam Mactromerispolynyma"
+    ],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Dalian Zhengjun Foodstuffs",
+    "buyer_slug": "dalian-zhengjun-foodstuffs",
+    "shipments_12m": 6,
+    "total_shipments": 13,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "Village, Ar 71769, Us",
+    "website": "",
+    "phone": "",
+    "product_sample": [
+      "Cargo Stowed Refrigerated Sat Requested Carrying Temperatuof Degrees Celsius Greenland Halibut Fas Hgt, Cargo Stowed Refrigerated Sthe Requested Carry",
+      "Frozen Hake Frozen Hake Merlucciusproductus Seller Msc Produ Cer Msc Dalian China Frozen Hake Frozen Hake Merlucciusproductus Seller Msc Produ Cer Msc",
+      "Frozen Hake Merluccius Productus, Frozen Hake",
+      "Frozen Hake Frozen Hake Merluccius Productus Bags Bags Caed Frozen Hake Frozen Hake Merluccius Productus Frozen Hake Frozen Hake Merluccius Productus ",
+      "Frozen Skin Pink Salmon Fillets, Frozen Pink Salmon Fillet"
+    ],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Barrufet Seafood",
+    "buyer_slug": "barrufet-seafood",
+    "shipments_12m": 5,
+    "total_shipments": 11,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "Calle Mercabarna Longitudinal 8 08040 Barcelona Cataluna Spain Eori # Esb65728651",
+    "website": "barrufetseafood.com",
+    "phone": "",
+    "product_sample": [
+      "Frozen Whole Cooked Netted Lobster Cers, Frozen Whole Raw Netted Lobster Frozen Cooked Lobster Claw Arms Cers, Frozen Whole Raw Netted Lobster Cers, F",
+      "Frozen Whole Raw Lobster Cers",
+      "Frozen Whole Netted Raw Lobster Frozen Whole Netted Raw Lobster Frozen Whole Netted Raw Lobster Temp Logger Hxv Jbv Cers",
+      "Frozen Whole Raw Lobster Export Reference"
+    ],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Gold Helm Import & Export",
+    "buyer_slug": "gold-helm-import-export",
+    "shipments_12m": 5,
+    "total_shipments": 5,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "goldhelm.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Maresmar S L",
+    "buyer_slug": "maresmar-s-l",
+    "shipments_12m": 4,
+    "total_shipments": 19,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "C/O Longitudinal 6 Nave 107 Mercabarna 08040 Barcelona Espana Movil-Jordi Cubells Spain",
+    "website": "maresmar.com",
+    "phone": "",
+    "product_sample": [
+      "Frozen Cooked Lobster Meat Minced Cers, Frozen Whole Raw Lobster Frozen Raw Lobster Bodies Destination Terminals Cers, Frozen Whole Raw Lobster Cers, ",
+      "Frozen Raw Whole Lobster, Frozen Raw Whole Lobster Caed, Frozen Raw Whole Lobster Caed Frozen Raw Whole Lobster Caed, Frozen Raw Whole Lobster Frozen ",
+      "Frozen Whole Cooked Netted Lobster Cers, Frozen Whole Raw Netted Lobsters Cers Consignees Rgsi, Frozen Whole Raw Netted Lobsters Frozen Whole Raw Nett",
+      "Frozen Whole Raw Lobster Cers, Frozen American Lobster Cooked Netted Cers, Frozen Cooked Lobster Whole Round Cers, Frozen Raw Lobster Whole Round Cers",
+      "Frozen Whole Raw American Lobster Packed Each Weighting Cers Incoterm Cif Barcelona, Frozen Whole Raw Lobster Cead Incoterm Cif Barcelona, Frozen Whol"
+    ],
+    "extracted_emails": [
+      "calidade@maresmar.com",
+      "malaga@maresmar.com",
+      "info@maresmar.com",
+      "zaragoza@maresmar.com"
+    ],
+    "contact_pages": [
+      "https://www.maresmar.com/contacto/"
+    ]
+  },
+  {
+    "company_name": "Klaas Puul Maroc",
+    "buyer_slug": "klaas-puul-maroc",
+    "shipments_12m": 4,
+    "total_shipments": 16,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)",
+      "Bumi Menara Internusa"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617",
+      "030626"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "Industrial Ct, Riverside, Ri 02915, Us",
+    "website": "klaaspuul.nl",
+    "phone": "",
+    "product_sample": [
+      "Cargo Stowed Refrigerated Sat Requested Carrying Temperatuof Degrees Celsius Shrimp Fresh Frozen Camarones Congelados Data Loger, Cargo Stowed Refrige",
+      "Cargo Stowed Refrigerated Sthe Requested Carrying Temperature Degrees Celsius Frozen Cooked Shrimp Party Blue Water Shipping Pansiontie Turku Contact ",
+      "Frozen Cooked Head Shell Shrimp Pandalus Borealis Cers, Frozen Cooked Shell Shrimp Cers Msc, Frozen Cooked Shell Shrimp Msc Cers",
+      "Cargo Stowed Refrigerated Sat Requested Carrying Temperatuof Degrees Celsius Frozen Cooked Shrimp Cers, Cargo Stowed Refrigerated Sthe Requested Carry",
+      "Cargo Stowed Refrigerated Sthe Requested Carrying Temperature Degrees Celsius Frozen Shrimp Organic Frozen Shrimp Bio Bsc Conventional Frozen Shrimp P"
+    ],
+    "extracted_emails": [
+      "info@klaaspuul.com"
+    ],
+    "contact_pages": [
+      "https://klaaspuul.nl/protostar/contact/",
+      "https://www.klaaspuul.com/contact/"
+    ]
+  },
+  {
+    "company_name": "Qingdao Beiyang Jiamei Seafood",
+    "buyer_slug": "qingdao-beiyang-jiamei-seafood",
+    "shipments_12m": 4,
+    "total_shipments": 6,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "Rm 701 Building 5 Qingdao Financial Center No 156 Shen Zhen Road Laoshan District Qingdaochina",
+    "website": "",
+    "phone": "",
+    "product_sample": [
+      "Frozen Cooked Shrimp Cers Frozen Cooked Shrimp Cers, Frozen Raw Shrimp Cers, Frozen Raw Shrimp Export Refer Ence Aes Itn Other, Crustacean Human Consu",
+      "Cargo Stowed Refrigerated Sthe Requested Carrying Temperature Degrees Celsius Frozen Cooked Shell Prawns Frozen Cooked Shell Prawns Cargo Stowed Refri",
+      "Cargo Stowed Refrigerated Sthe Requested Carrying Temperature Degrees Celsius Cod Post Yunping Byjmfoods",
+      "Frozen Cooked Shell Shrimp Reefer Frozen Cooked Shell Shrimp Reefer Ttl Ttl Ttl Frozen Cooked Shell Shrimp, Frozen Cooked Shrimp",
+      "Cargo Stowed Refrigerated Sthe Requested Carrying Temperature Degrees Celsius Cod"
+    ],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Dalian Great Mother Fisheries",
+    "buyer_slug": "dalian-great-mother-fisheries",
+    "shipments_12m": 4,
+    "total_shipments": 5,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "No 123 1 1 No 196 Guibai Road Houyan Village 116000 Dalian China",
+    "website": "",
+    "phone": "",
+    "product_sample": [
+      "Cargo Stowed Refrigerated Sthe Requested Carrying Temperature Degrees Celsius Frozen Sea Cucumber Gutted Flower Cucumaria Frondosa Caed Contact Martin",
+      "Frozen Greenland Halibut Cers Cargo Stowed Refrigerated Sat Requested Carrying Temperatu Degrees Celsius"
+    ],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Jiangsu High Hope Arser",
+    "buyer_slug": "jiangsu-high-hope-arser",
+    "shipments_12m": 4,
+    "total_shipments": 5,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "18F Hongxin Mansion 98 Jianye Road Nanjing 210004 China",
+    "website": "hhcold.com",
+    "phone": "",
+    "product_sample": [
+      "Lumber Nicola Valley Spf Btr Blocks Details Contract Nicola Valley Spf Econ Blocks Details Contract, Softwood Lumber Spf Said Softwood Lumber Spf Cont",
+      "Canadian Lumber, Canadian Lumber Spf, Spf Lumber Spf Lumber Free Days Destination Caed, Canadian Lumber Spf Canadian Lumber Spf Shippers Business Ein ",
+      "Lumber Canadian Softwood Lumber, Lumbers Canadian Softwood Lumber, Lumber Spf Lumber, Lumber Canadian Softood Lumber, Canadian Softwood Lumber",
+      "Red Oak Lumber, Red Oak Lumber Red Oak Lumber Mbf Cif Shanghai China Red Oak Lumber Red Oak Lumber Mbf Cif Shanghai China Solid Wood Other Than Conife",
+      "Frozen Pork Head Tongueless Cers Attn Westshefford Uscc Contact Person Hhcold, Frozen Pork Head Tongueless Cers Temperature Attn Westshefford Uscc Con"
+    ],
+    "extracted_emails": [
+      "info@hhcold.com",
+      "dflz@hhcold.com"
+    ],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Tan Hai Hoa",
+    "buyer_slug": "tan-hai-hoa",
+    "shipments_12m": 3,
+    "total_shipments": 7,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "77 Tran Quang Dieu Ext Street Ward 13 District 3 Ho Chi Minh City Vietnam Fax:",
+    "website": "tanhaihoa.vn",
+    "phone": "",
+    "product_sample": [
+      "Cargo Stowed Refrigerated Sthe Requested Carrying Temperature Degrees Celsius Frozen Capelin Whole Round Size Plant Master Canada Cers Tax, Frozen Cap",
+      "Cargo Stowed Refrigerated Sat Requested Carrying Temperatuof Degrees Celsius Frozen Capelin Whole Round Cers Contact Person Huy Telephone Tanhaihoa Gm",
+      "Cargo Stowed Refrigerated Sthe Requested Carrying Temperature Degrees Celsius Frozen Whole Capelin Mallotus Villosus Tax Tanhaihoa Gmail, Frozen Whole",
+      "Cargo Stowed Refrigerated Sat Requested Carrying Temperatuof Degrees Celsius Frozen Whole Capelin Tax Haihoa Hcm Fpt Tan Hai Hoa Cers"
+    ],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "International Seafood And Bait",
+    "buyer_slug": "international-seafood-and-bait",
+    "shipments_12m": 3,
+    "total_shipments": 5,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "262 Boul J D Gauthier Shippagan Nb Canada E85 1R1",
+    "website": "entship.ca",
+    "phone": "",
+    "product_sample": [
+      "Seafrozen Illex Squid Whole Round Grs Illex Argentinus Weig Thermograph Ecx Gro Bait End Use Only Reight Abroad Contact Nicole Yat Hfx Oceanexp Kwe Se",
+      "Slac Frozen Fish Heads Slac Frozen Fish Heads Redfish Sebastes Marinus Deapw Redfish Sebastes Mentella Bait End Use Only Slac Frozen Fish Heads, Slac ",
+      "Plt Mackerel Scomber Scombrus Bait End Use Only Plt Mackerel Scomber Scombrus Bait End Use Only Plt Mackerel Scomber Scombrus Bait End Use Only, Atlan",
+      "Slac Atlantic Mackerel Round Frozen Scomber Scombrus Bait Use Only, Atlantic Mackerel Round Frozen Scomber Scombrus Bait Use Only Atlantic Mackerel Ro",
+      "Seafrozen Illex Squid Whole Round Grs Illex Argentinus Weig Thermograph Ecx Seafrozen Illex Squid Whole Round Grs Illex Argentinus Weig Thermograph Ec"
+    ],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Guangzhou Yuanweisheng Trade",
+    "buyer_slug": "guangzhou-yuanweisheng-trade",
+    "shipments_12m": 3,
+    "total_shipments": 4,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "Room 116 4Th No 29 Zhengtong Road 510405 Baiyun District Guangzhou China",
+    "website": "",
+    "phone": "",
+    "product_sample": [
+      "Cargo Stowed Refrigerated Sthe Requested Carrying Temperature Degrees Celsius Sea Cucumber Frozen Split Cut Head Gutin, Cargo Stowed Refrigerated Sthe",
+      "Frozen Sea Cucumber Gutted Flower Cucu, Frozen Sea Cucumber Gutted Head Cucumaria Frondosa Cers",
+      "Cargo Stowed Refrigerated Sthe Requested Carrying Temperature Degrees Celsius Frozen Sea Cucumber Ocean Run Caed Pkgs",
+      "Frozen Cooked Salted Sea Cucumber Skin"
+    ],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Shenzhen Yueshi Supply Chain Manage",
+    "buyer_slug": "shenzhen-yueshi-supply-chain-manage",
+    "shipments_12m": 3,
+    "total_shipments": 3,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "Room 1801 Cofco Asia Pacific Build Shenzhen Gd 518000 China",
+    "website": "",
+    "phone": "",
+    "product_sample": [
+      "Frozen Pork Head Tongueless Frozen Pork Head Tongueless Caed, Frozen Pork Back Bone, Frozen Pork Neck Bone Edible Meat, Frozen Pork Hind Feet, Frozen ",
+      "Fresh Cherries Fresh Cherries Plastic Cers Vent Open Usci Cxf Usci Reefer Temperature Celsius, Fresh Cherries Fresh Cherries Plastic Cers Usci Cxf Bui",
+      "Female Cers",
+      "Frozen Boneless Beef Frozen Boneless Beef Brisket Fat Chuck Roll Chuck Ribs Cut Half Chuck Tender Neck Shin Oyster Blade Bolar Blade Agreement Minerva",
+      "Frozen Boneless Beef Neck Frozen Boneless Beef Chuck Roll Frozen Boneless Beef Bolar Blade Frozen Boneless Beef Shin Frozen Boneless Beef Oyster Blade"
+    ],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Shanghai Hukas Supply Chain",
+    "buyer_slug": "shanghai-hukas-supply-chain",
+    "shipments_12m": 3,
+    "total_shipments": 3,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "Room A123 2Nd Floor Building 36 No 1-42 No 83 Lane Hongxiang North Road Lingang New Area China",
+    "website": "",
+    "phone": "",
+    "product_sample": [
+      "Cargo Stowed Refrigerated Sthe Requested Carrying Temperature Degrees Celsius Frozen Raw Shell Prawns Frozen Raw Shell Prawns Zone Usci Mac Yhbm Cathi",
+      "Raw Frozen Sea Cucumber Cers Shanghai Pilot Free Trade Zone Mac Yhbm Contact Person",
+      "Frozen Raw Shrimp Hscd Crustacean Human Consumption Coldwater Shrimps Prawns Pandalus Spp Please Note Quantity Cargo Are Based Ocean Carrier Has Knowl"
+    ],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Rizhao Xingao Food Technology",
+    "buyer_slug": "rizhao-xingao-food-technology",
+    "shipments_12m": 3,
+    "total_shipments": 3,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "rizhaoxingao.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Shanghai Tongtong Food",
+    "buyer_slug": "shanghai-tongtong-food",
+    "shipments_12m": 3,
+    "total_shipments": 3,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "shanghaitongtong.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Rongcheng South Light Foodstuff",
+    "buyer_slug": "rongcheng-south-light-foodstuff",
+    "shipments_12m": 3,
+    "total_shipments": 3,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Dalian Xiang Yun Food",
+    "buyer_slug": "dalian-xiang-yun-food",
+    "shipments_12m": 3,
+    "total_shipments": 3,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Saigon Food Joint Stock",
+    "buyer_slug": "saigon-food-joint-stock",
+    "shipments_12m": 2,
+    "total_shipments": 4,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "saigonfood.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Trung Son Seafood Processing Jsc",
+    "buyer_slug": "trung-son-seafood-processing-jsc",
+    "shipments_12m": 2,
+    "total_shipments": 2,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Fuqing Xinderun Food",
+    "buyer_slug": "fuqing-xinderun-food",
+    "shipments_12m": 2,
+    "total_shipments": 2,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Long Huynh Trade And Development",
+    "buyer_slug": "long-huynh-trade-and-development",
+    "shipments_12m": 2,
+    "total_shipments": 2,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "longhuynh.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "The Market St Thomas",
+    "buyer_slug": "the-market-st-thomas",
+    "shipments_12m": 2,
+    "total_shipments": 2,
+    "indonesian_suppliers": [
+      "PT Bahari Makmur Sejati (BMS)"
+    ],
+    "hs_codes": [
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bahari-makmur-sejati",
+    "country": "United States",
+    "address": "",
+    "website": "marketst.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [
+      "press@marketstreet.com"
+    ],
+    "contact_pages": []
+  },
+  {
+    "company_name": "The Market St Croix",
+    "buyer_slug": "the-market-st-croix",
+    "shipments_12m": 2,
+    "total_shipments": 2,
+    "indonesian_suppliers": [
+      "PT Bahari Makmur Sejati (BMS)"
+    ],
+    "hs_codes": [
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bahari-makmur-sejati",
+    "country": "United States",
+    "address": "",
+    "website": "marketst.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [
+      "press@marketstreet.com"
+    ],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Quang Hieu Foods",
+    "buyer_slug": "quang-hieu-foods",
+    "shipments_12m": 1,
+    "total_shipments": 18,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)",
+      "Bumi Menara Internusa"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617",
+      "030626"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Tsukiji Kanisho",
+    "buyer_slug": "tsukiji-kanisho",
+    "shipments_12m": 1,
+    "total_shipments": 8,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Trung Son Long An",
+    "buyer_slug": "trung-son-long-an",
+    "shipments_12m": 1,
+    "total_shipments": 7,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Pasapesca S A",
+    "buyer_slug": "pasapesca-s-a",
+    "shipments_12m": 1,
+    "total_shipments": 5,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Trans Pacific Seafood",
+    "buyer_slug": "trans-pacific-seafood",
+    "shipments_12m": 1,
+    "total_shipments": 2,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "transpacific.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Manet Import S L",
+    "buyer_slug": "manet-import-s-l",
+    "shipments_12m": 1,
+    "total_shipments": 2,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Dalian Tongzhao International Trade",
+    "buyer_slug": "dalian-tongzhao-international-trade",
+    "shipments_12m": 1,
+    "total_shipments": 2,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Million Far East",
+    "buyer_slug": "million-far-east",
+    "shipments_12m": 1,
+    "total_shipments": 1,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "millionfareast.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [
+      "million@millionfareast.com"
+    ],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Nettuno Alimentari S P A",
+    "buyer_slug": "nettuno-alimentari-s-p-a",
+    "shipments_12m": 1,
+    "total_shipments": 1,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Tungkong Seafood Ice",
+    "buyer_slug": "tungkong-seafood-ice",
+    "shipments_12m": 1,
+    "total_shipments": 1,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Little Bay Lobster",
+    "buyer_slug": "little-bay-lobster",
+    "shipments_12m": 1,
+    "total_shipments": 1,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "littlebaylobster.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": [
+      "https://littlebaylobster.com/about-us/our-company",
+      "https://littlebaylobster.com/about-us/our-boats",
+      "https://littlebaylobster.com/about-us/our-process"
+    ]
+  },
+  {
+    "company_name": "Massy Stores Slu",
+    "buyer_slug": "massy-stores-slu",
+    "shipments_12m": 1,
+    "total_shipments": 1,
+    "indonesian_suppliers": [
+      "PT Bahari Makmur Sejati (BMS)"
+    ],
+    "hs_codes": [
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bahari-makmur-sejati",
+    "country": "United States",
+    "address": "",
+    "website": "massystoresslu.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": [
+      "https://massystoresslu.com/about-us/"
+    ]
+  },
+  {
+    "company_name": "Viciunai Ukraina",
+    "buyer_slug": "viciunai-ukraina",
+    "shipments_12m": 0,
+    "total_shipments": 112,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)",
+      "Bumi Menara Internusa"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617",
+      "030626"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Bahamas Food Services",
+    "buyer_slug": "bahamas-food-services",
+    "shipments_12m": 0,
+    "total_shipments": 53,
+    "indonesian_suppliers": [
+      "PT Bahari Makmur Sejati (BMS)"
+    ],
+    "hs_codes": [
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bahari-makmur-sejati",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Donggang Defeng Foodstuff",
+    "buyer_slug": "donggang-defeng-foodstuff",
+    "shipments_12m": 0,
+    "total_shipments": 52,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Iceberg Fish",
+    "buyer_slug": "iceberg-fish",
+    "shipments_12m": 0,
+    "total_shipments": 42,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "icebergfish.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Rizhao Rongxing",
+    "buyer_slug": "rizhao-rongxing",
+    "shipments_12m": 0,
+    "total_shipments": 41,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Dandong Zhengrun Food",
+    "buyer_slug": "dandong-zhengrun-food",
+    "shipments_12m": 0,
+    "total_shipments": 40,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Aliments Del Mar Ultracongelats",
+    "buyer_slug": "aliments-del-mar-ultracongelats",
+    "shipments_12m": 0,
+    "total_shipments": 30,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Maruha Nichiro",
+    "buyer_slug": "maruha-nichiro",
+    "shipments_12m": 0,
+    "total_shipments": 30,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "maruhanichiro.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Pacific American Fish",
+    "buyer_slug": "pacific-american-fish",
+    "shipments_12m": 0,
+    "total_shipments": 30,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "pacificamerican.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Next",
+    "buyer_slug": "next",
+    "shipments_12m": 0,
+    "total_shipments": 25,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "next.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": [
+      "https://next.com/leadership/",
+      "https://next.com/contact/"
+    ]
+  },
+  {
+    "company_name": "Beaver Street Fisheries",
+    "buyer_slug": "beaver-street-fisheries",
+    "shipments_12m": 0,
+    "total_shipments": 23,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)",
+      "PT Bahari Makmur Sejati (BMS)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "beaverstreet.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Rizhao Meijia Keyuan Foods",
+    "buyer_slug": "rizhao-meijia-keyuan-foods",
+    "shipments_12m": 0,
+    "total_shipments": 18,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Kyokuyo",
+    "buyer_slug": "kyokuyo",
+    "shipments_12m": 0,
+    "total_shipments": 18,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "kyokuyo.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Weihai Boow Foods",
+    "buyer_slug": "weihai-boow-foods",
+    "shipments_12m": 0,
+    "total_shipments": 17,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Mersey Seafoods",
+    "buyer_slug": "mersey-seafoods",
+    "shipments_12m": 0,
+    "total_shipments": 16,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)",
+      "Bumi Menara Internusa"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617",
+      "030626"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "merseyseafoods.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": [
+      "https://merseyseafoods.com/about-us/"
+    ]
+  },
+  {
+    "company_name": "Yugmortrans",
+    "buyer_slug": "yugmortrans",
+    "shipments_12m": 0,
+    "total_shipments": 16,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Dalian Tianbao Green Foods",
+    "buyer_slug": "dalian-tianbao-green-foods",
+    "shipments_12m": 0,
+    "total_shipments": 12,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Yantai Fubao Foodstuffs",
+    "buyer_slug": "yantai-fubao-foodstuffs",
+    "shipments_12m": 0,
+    "total_shipments": 12,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Klion",
+    "buyer_slug": "klion",
+    "shipments_12m": 0,
+    "total_shipments": 12,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "klion.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Yantai Lumei Foodstuff",
+    "buyer_slug": "yantai-lumei-foodstuff",
+    "shipments_12m": 0,
+    "total_shipments": 10,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Pesquera Quintero S A",
+    "buyer_slug": "pesquera-quintero-s-a",
+    "shipments_12m": 0,
+    "total_shipments": 10,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "pesqueraquintero.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [
+      "contacto@pesqueraquintero.com"
+    ],
+    "contact_pages": [
+      "https://pesqueraquintero.com/contacto/"
+    ]
+  },
+  {
+    "company_name": "Cool Fish",
+    "buyer_slug": "cool-fish",
+    "shipments_12m": 0,
+    "total_shipments": 9,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "cool-fish.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Yantai Longxiang Foodstuff",
+    "buyer_slug": "yantai-longxiang-foodstuff",
+    "shipments_12m": 0,
+    "total_shipments": 8,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Rizhao Rirong Aquatic Products",
+    "buyer_slug": "rizhao-rirong-aquatic-products",
+    "shipments_12m": 0,
+    "total_shipments": 8,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Shandong Meijia Group",
+    "buyer_slug": "shandong-meijia-group",
+    "shipments_12m": 0,
+    "total_shipments": 8,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Sea Harvest Seafood 2019",
+    "buyer_slug": "sea-harvest-seafood-2019",
+    "shipments_12m": 0,
+    "total_shipments": 7,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "seaharvest.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Labcook Korea",
+    "buyer_slug": "labcook-korea",
+    "shipments_12m": 0,
+    "total_shipments": 7,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Nichimo",
+    "buyer_slug": "nichimo",
+    "shipments_12m": 0,
+    "total_shipments": 5,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "nichimo.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Dalian Rifu Food",
+    "buyer_slug": "dalian-rifu-food",
+    "shipments_12m": 0,
+    "total_shipments": 4,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)",
+      "Bumi Menara Internusa"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617",
+      "030626"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Dalian Sunshine Foods",
+    "buyer_slug": "dalian-sunshine-foods",
+    "shipments_12m": 0,
+    "total_shipments": 4,
+    "indonesian_suppliers": [
+      "Bumi Menara Internusa"
+    ],
+    "hs_codes": [
+      "030616",
+      "030613",
+      "030626"
+    ],
+    "manifest_source": "importyeti.com/company/bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Cape Seafood",
+    "buyer_slug": "cape-seafood",
+    "shipments_12m": 0,
+    "total_shipments": 3,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "capeseafood.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Blue Sea Products",
+    "buyer_slug": "blue-sea-products",
+    "shipments_12m": 0,
+    "total_shipments": 3,
+    "indonesian_suppliers": [
+      "PT Bahari Makmur Sejati (BMS)"
+    ],
+    "hs_codes": [
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bahari-makmur-sejati",
+    "country": "United States",
+    "address": "",
+    "website": "blueseaproducts.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [
+      "feedback@blueseaproducts.com"
+    ],
+    "contact_pages": [
+      "https://blueseaproducts.com/about-us/",
+      "https://blueseaproducts.com/contact-us/",
+      "https://blueseaproducts.com/about-us/#distribution_center"
+    ]
+  },
+  {
+    "company_name": "Encased Products",
+    "buyer_slug": "encased-products",
+    "shipments_12m": 0,
+    "total_shipments": 2,
+    "indonesian_suppliers": [
+      "PT Bahari Makmur Sejati (BMS)"
+    ],
+    "hs_codes": [
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bahari-makmur-sejati",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Fresh Fish Del Ecuador Cia",
+    "buyer_slug": "fresh-fish-del-ecuador-cia",
+    "shipments_12m": 0,
+    "total_shipments": 1,
+    "indonesian_suppliers": [
+      "PT Bumi Menara Internusa (BMI)",
+      "PT Bahari Makmur Sejati (BMS)"
+    ],
+    "hs_codes": [
+      "030614",
+      "030616",
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "Tianjin Ronggui International",
+    "buyer_slug": "tianjin-ronggui-international",
+    "shipments_12m": 0,
+    "total_shipments": 1,
+    "indonesian_suppliers": [
+      "Bumi Menara Internusa"
+    ],
+    "hs_codes": [
+      "030616",
+      "030613",
+      "030626"
+    ],
+    "manifest_source": "importyeti.com/company/bumi-menara-internusa",
+    "country": "United States",
+    "address": "",
+    "website": "",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [],
+    "contact_pages": []
+  },
+  {
+    "company_name": "H&N Group",
+    "buyer_slug": "h-n-group",
+    "shipments_12m": 0,
+    "total_shipments": 1,
+    "indonesian_suppliers": [
+      "PT Bahari Makmur Sejati (BMS)"
+    ],
+    "hs_codes": [
+      "030613",
+      "030617"
+    ],
+    "manifest_source": "importyeti.com/company/pt-bahari-makmur-sejati",
+    "country": "United States",
+    "address": "",
+    "website": "hngroup.com",
+    "phone": "",
+    "product_sample": [],
+    "extracted_emails": [
+      "connect@hngroup.com"
+    ],
+    "contact_pages": [
+      "https://hngroup.com/get-to-know#team",
+      "https://hngroup.com/join-our-team",
+      "https://aboutseafood.com/about/better-seafood-board-3/ "
+    ]
+  },
+  {
+    "company_name": "Henry Lamotte Food GmbH",
+    "buyer_slug": "lamotte",
+    "shipments_12m": 0,
+    "total_shipments": 0,
+    "indonesian_suppliers": [
+      "Tuna / Tilapia Target Buyer (EU/US Market)"
+    ],
+    "hs_codes": [
+      "160414",
+      "030487",
+      "030461"
+    ],
+    "manifest_source": "Compro-Aligned Tuna & Tilapia Discovery",
+    "country": "Germany",
+    "address": "Germany",
+    "website": "lamotte.de",
+    "phone": "",
+    "product_sample": [
+      "Canned Tuna, Frozen Fish & Seafood"
+    ],
+    "extracted_emails": [
+      "info@lamotte-services.de"
+    ],
+    "contact_pages": [],
+    "region": "Europe / MENA",
+    "target_commodities": "Canned Tuna, Frozen Fish & Seafood"
+  },
+  {
+    "company_name": "Seafish S.r.l. Italy",
+    "buyer_slug": "seafish",
+    "shipments_12m": 0,
+    "total_shipments": 0,
+    "indonesian_suppliers": [
+      "Tuna / Tilapia Target Buyer (EU/US Market)"
+    ],
+    "hs_codes": [
+      "160414",
+      "030487",
+      "030461"
+    ],
+    "manifest_source": "Compro-Aligned Tuna & Tilapia Discovery",
+    "country": "Italy",
+    "address": "Italy",
+    "website": "seafish.it",
+    "phone": "",
+    "product_sample": [
+      "Yellowfin Tuna Loins (Sashimi / Frozen)"
+    ],
+    "extracted_emails": [],
+    "contact_pages": [],
+    "region": "Europe / MENA",
+    "target_commodities": "Yellowfin Tuna Loins (Sashimi / Frozen)"
+  },
+  {
+    "company_name": "Amacore B.V.",
+    "buyer_slug": "amacore",
+    "shipments_12m": 0,
+    "total_shipments": 0,
+    "indonesian_suppliers": [
+      "Tuna / Tilapia Target Buyer (EU/US Market)"
+    ],
+    "hs_codes": [
+      "160414",
+      "030487",
+      "030461"
+    ],
+    "manifest_source": "Compro-Aligned Tuna & Tilapia Discovery",
+    "country": "Netherlands",
+    "address": "Netherlands",
+    "website": "amacore.nl",
+    "phone": "",
+    "product_sample": [
+      "Yellowfin Tuna, Frozen Tilapia & Seafood"
+    ],
+    "extracted_emails": [
+      "gino@amacore.nl"
+    ],
+    "contact_pages": [],
+    "region": "Europe / MENA",
+    "target_commodities": "Yellowfin Tuna, Frozen Tilapia & Seafood"
+  },
+  {
+    "company_name": "Sea Fresh Retail B.V.",
+    "buyer_slug": "seafresh",
+    "shipments_12m": 0,
+    "total_shipments": 0,
+    "indonesian_suppliers": [
+      "Tuna / Tilapia Target Buyer (EU/US Market)"
+    ],
+    "hs_codes": [
+      "160414",
+      "030487",
+      "030461"
+    ],
+    "manifest_source": "Compro-Aligned Tuna & Tilapia Discovery",
+    "country": "Netherlands",
+    "address": "Netherlands",
+    "website": "seafresh.nl",
+    "phone": "",
+    "product_sample": [
+      "Yellowfin Tuna Saku / Steaks / Cubes"
+    ],
+    "extracted_emails": [
+      "retail@seafresh.nl"
+    ],
+    "contact_pages": [],
+    "region": "Europe / MENA",
+    "target_commodities": "Yellowfin Tuna Saku / Steaks / Cubes"
+  },
+  {
+    "company_name": "Nova Seafood Poland",
+    "buyer_slug": "novaseafood",
+    "shipments_12m": 0,
+    "total_shipments": 0,
+    "indonesian_suppliers": [
+      "Tuna / Tilapia Target Buyer (EU/US Market)"
+    ],
+    "hs_codes": [
+      "160414",
+      "030487",
+      "030461"
+    ],
+    "manifest_source": "Compro-Aligned Tuna & Tilapia Discovery",
+    "country": "Poland",
+    "address": "Poland",
+    "website": "novaseafood.pl",
+    "phone": "",
+    "product_sample": [
+      "Yellowfin Tuna & Frozen Pelagic Fish"
+    ],
+    "extracted_emails": [
+      "novaimport@novaseafood.pl"
+    ],
+    "contact_pages": [],
+    "region": "Europe / MENA",
+    "target_commodities": "Yellowfin Tuna & Frozen Pelagic Fish"
+  },
+  {
+    "company_name": "All-Fish Handelsgesellschaft",
+    "buyer_slug": "all-fish",
+    "shipments_12m": 0,
+    "total_shipments": 0,
+    "indonesian_suppliers": [
+      "Tuna / Tilapia Target Buyer (EU/US Market)"
+    ],
+    "hs_codes": [
+      "160414",
+      "030487",
+      "030461"
+    ],
+    "manifest_source": "Compro-Aligned Tuna & Tilapia Discovery",
+    "country": "Germany",
+    "address": "Germany",
+    "website": "all-fish.de",
+    "phone": "",
+    "product_sample": [
+      "Frozen Fish Fillets (Tilapia / Tuna)"
+    ],
+    "extracted_emails": [],
+    "contact_pages": [],
+    "region": "Europe / MENA",
+    "target_commodities": "Frozen Fish Fillets (Tilapia / Tuna)"
+  },
+  {
+    "company_name": "Lestena Seafood Europe",
+    "buyer_slug": "lestena",
+    "shipments_12m": 0,
+    "total_shipments": 0,
+    "indonesian_suppliers": [
+      "Tuna / Tilapia Target Buyer (EU/US Market)"
+    ],
+    "hs_codes": [
+      "160414",
+      "030487",
+      "030461"
+    ],
+    "manifest_source": "Compro-Aligned Tuna & Tilapia Discovery",
+    "country": "Europe",
+    "address": "Europe",
+    "website": "lestena.eu",
+    "phone": "",
+    "product_sample": [
+      "Frozen Fish & Tilapia Fillets"
+    ],
+    "extracted_emails": [
+      "sales@lestena.eu"
+    ],
+    "contact_pages": [],
+    "region": "Europe / MENA",
+    "target_commodities": "Frozen Fish & Tilapia Fillets"
+  },
+  {
+    "company_name": "Umios Europe B.V.",
+    "buyer_slug": "umios-europe",
+    "shipments_12m": 0,
+    "total_shipments": 0,
+    "indonesian_suppliers": [
+      "Tuna / Tilapia Target Buyer (EU/US Market)"
+    ],
+    "hs_codes": [
+      "160414",
+      "030487",
+      "030461"
+    ],
+    "manifest_source": "Compro-Aligned Tuna & Tilapia Discovery",
+    "country": "Netherlands",
+    "address": "Netherlands",
+    "website": "umios-europe.com",
+    "phone": "",
+    "product_sample": [
+      "Frozen Tilapia Fillets & Canned/Frozen Tuna"
+    ],
+    "extracted_emails": [],
+    "contact_pages": [],
+    "region": "Europe / MENA",
+    "target_commodities": "Frozen Tilapia Fillets & Canned/Frozen Tuna"
+  },
+  {
+    "company_name": "Ocean Beauty Seafoods",
+    "buyer_slug": "oceanbeauty",
+    "shipments_12m": 0,
+    "total_shipments": 0,
+    "indonesian_suppliers": [
+      "Tuna / Tilapia Target Buyer (EU/US Market)"
+    ],
+    "hs_codes": [
+      "160414",
+      "030487",
+      "030461"
+    ],
+    "manifest_source": "Compro-Aligned Tuna & Tilapia Discovery",
+    "country": "Seattle, WA, US",
+    "address": "Seattle, WA, US",
+    "website": "oceanbeauty.com",
+    "phone": "",
+    "product_sample": [
+      "Frozen Tuna, Tilapia & Seafood"
+    ],
+    "extracted_emails": [],
+    "contact_pages": [],
+    "region": "US",
+    "target_commodities": "Frozen Tuna, Tilapia & Seafood"
+  },
+  {
+    "company_name": "Trident Seafoods",
+    "buyer_slug": "tridentseafoods",
+    "shipments_12m": 0,
+    "total_shipments": 0,
+    "indonesian_suppliers": [
+      "Tuna / Tilapia Target Buyer (EU/US Market)"
+    ],
+    "hs_codes": [
+      "160414",
+      "030487",
+      "030461"
+    ],
+    "manifest_source": "Compro-Aligned Tuna & Tilapia Discovery",
+    "country": "Seattle, WA, US",
+    "address": "Seattle, WA, US",
+    "website": "tridentseafoods.com",
+    "phone": "",
+    "product_sample": [
+      "Frozen Fish, Tuna & Value-Added Seafood"
+    ],
+    "extracted_emails": [],
+    "contact_pages": [],
+    "region": "US",
+    "target_commodities": "Frozen Fish, Tuna & Value-Added Seafood"
+  },
+  {
+    "company_name": "Chicken of the Sea",
+    "buyer_slug": "chickenofthesea",
+    "shipments_12m": 0,
+    "total_shipments": 0,
+    "indonesian_suppliers": [
+      "Tuna / Tilapia Target Buyer (EU/US Market)"
+    ],
+    "hs_codes": [
+      "160414",
+      "030487",
+      "030461"
+    ],
+    "manifest_source": "Compro-Aligned Tuna & Tilapia Discovery",
+    "country": "El Segundo, CA, US",
+    "address": "El Segundo, CA, US",
+    "website": "chickenofthesea.com",
+    "phone": "",
+    "product_sample": [
+      "Canned Tuna & Tuna Pouch"
+    ],
+    "extracted_emails": [],
+    "contact_pages": [],
+    "region": "US",
+    "target_commodities": "Canned Tuna & Tuna Pouch"
+  },
+  {
+    "company_name": "Bumble Bee Foods",
+    "buyer_slug": "bumblebee",
+    "shipments_12m": 0,
+    "total_shipments": 0,
+    "indonesian_suppliers": [
+      "Tuna / Tilapia Target Buyer (EU/US Market)"
+    ],
+    "hs_codes": [
+      "160414",
+      "030487",
+      "030461"
+    ],
+    "manifest_source": "Compro-Aligned Tuna & Tilapia Discovery",
+    "country": "San Diego, CA, US",
+    "address": "San Diego, CA, US",
+    "website": "bumblebee.com",
+    "phone": "",
+    "product_sample": [
+      "Canned Tuna & Tuna Pouch"
+    ],
+    "extracted_emails": [],
+    "contact_pages": [],
+    "region": "US",
+    "target_commodities": "Canned Tuna & Tuna Pouch"
+  },
+  {
+    "company_name": "StarKist Co.",
+    "buyer_slug": "starkist",
+    "shipments_12m": 0,
+    "total_shipments": 0,
+    "indonesian_suppliers": [
+      "Tuna / Tilapia Target Buyer (EU/US Market)"
+    ],
+    "hs_codes": [
+      "160414",
+      "030487",
+      "030461"
+    ],
+    "manifest_source": "Compro-Aligned Tuna & Tilapia Discovery",
+    "country": "Reston, VA, US",
+    "address": "Reston, VA, US",
+    "website": "starkist.com",
+    "phone": "",
+    "product_sample": [
+      "Canned Tuna & Tuna Pouch"
+    ],
+    "extracted_emails": [],
+    "contact_pages": [],
+    "region": "US",
+    "target_commodities": "Canned Tuna & Tuna Pouch"
   }
 ]
