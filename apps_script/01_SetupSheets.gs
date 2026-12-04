@@ -60,15 +60,17 @@ function setupControlPanelSheet_(ss) {
     ['Auto Scrape/Enrich Resume', true],
     ['Remaining Gmail Quota (Auto)', ''],
     ['Email Subject Template', 'Supply Inquiry: {{commodities}} from {{sender_company}}'],
-    ['Email Body Template', getDefaultEmailBodyTemplate_()]
+    ['Email Body Template', getDefaultEmailBodyTemplate_()],
+    ['Claude API Key (Optional)', ''],
+    ['Claude Model', 'claude-3-5-haiku-latest']
   ];
 
   sheet.getRange(1, 1, rows.length, 2).setValues(rows);
   styleHeaderRow_(sheet, 2);
 
-  sheet.getRange('A2:A18').setBackground('#F8FAFC').setFontWeight('bold').setVerticalAlignment('middle');
-  sheet.getRange('B2:B18').setVerticalAlignment('middle').setWrapStrategy(SpreadsheetApp.WrapStrategy.WRAP);
-  sheet.getRange('A1:B18').setBorder(true, true, true, true, true, true, '#CBD5E1', SpreadsheetApp.BorderStyle.SOLID);
+  sheet.getRange('A2:A20').setBackground('#F8FAFC').setFontWeight('bold').setVerticalAlignment('middle');
+  sheet.getRange('B2:B20').setVerticalAlignment('middle').setWrapStrategy(SpreadsheetApp.WrapStrategy.WRAP);
+  sheet.getRange('A1:B20').setBorder(true, true, true, true, true, true, '#CBD5E1', SpreadsheetApp.BorderStyle.SOLID);
 
   sheet.getRange('B14:B15').insertCheckboxes();
   sheet.setColumnWidth(1, 260);

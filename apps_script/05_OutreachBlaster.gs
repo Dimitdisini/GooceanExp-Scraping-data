@@ -16,27 +16,114 @@ function generateDraftColumns() {
     return;
   }
 
-  const data = sheet.getRange(2, 1, lastRow - 1, 18).getValues();
+  const useClaude = Boolean(cfg.claudeApiKey);
+  const startTime = Date.now();
+  const data = sheet.getRange(2, 1, lastRow - 1, 20).getValues();
   const drafts = [];
+  let aiCount = 0;
 
   for (let i = 0; i < data.length; i++) {
     const company = String(data[i][BUYER_COLS.COMPANY_NAME - 1] || '').trim();
+    const existingSubj = String(data[i][BUYER_COLS.EMAIL_SUBJECT - 1] || '').trim();
+    const existingBody = String(data[i][BUYER_COLS.EMAIL_BODY - 1] || '').trim();
+
     if (!company) {
       drafts.push(['', '']);
       continue;
     }
-    const mail = buildTemplateEmail_({
+
+    // Jika draft sudah ada dan pakai mode AI, pertahankan agar hemat kuota & waktu
+    if (useClaude && existingSubj && existingBody) {
+      drafts.push([existingSubj, existingBody]);
+      continue;
+    }
+
+    const buyerCtx = {
       companyName: company,
+      picRole: String(data[i][BUYER_COLS.PIC_ROLE - 1] || '').trim(),
       region: String(data[i][BUYER_COLS.REGION - 1] || cfg.targetRegions).trim(),
       commodities: String(data[i][BUYER_COLS.COMMODITIES - 1] || cfg.targetCommodities).trim(),
-      existingSuppliers: String(data[i][BUYER_COLS.EXISTING_SUPPLIERS - 1] || 'Indonesian exporters').trim()
-    }, cfg, hasAtt);
+      existingSuppliers: String(data[i][BUYER_COLS.EXISTING_SUPPLIERS - 1] || 'regional exporters').trim(),
+      productSample: String(data[i][BUYER_COLS.PRODUCT_SAMPLE - 1] || '').trim()
+    };
+
+    let mail = null;
+    if (useClaude && (Date.now() - startTime) < RUNTIME_LIMITS.MAX_EXECUTION_MS) {
+      mail = generateClaudePersonalizedEmail_(buyerCtx, cfg, hasAtt);
+      if (mail) {
+        aiCount++;
+        Utilities.sleep(300);
+      }
+    }
+
+    if (!mail) {
+      mail = buildTemplateEmail_(buyerCtx, cfg, hasAtt);
+    }
     drafts.push([mail.subject, mail.body]);
   }
 
   sheet.getRange(2, BUYER_COLS.EMAIL_SUBJECT, drafts.length, 2).setValues(drafts);
-  logEvent_('INFO', 'Outreach', 'Draft email di-generate untuk ' + drafts.length + ' buyer.', '');
-  SpreadsheetApp.getUi().alert('Draft Email Subject & Body berhasil di-generate untuk ' + drafts.length + ' baris.');
+  const modeNote = useClaude ? (' (Claude AI personalized: ' + aiCount + ')') : ' (Template mode)';
+  logEvent_('INFO', 'Outreach', 'Draft email di-generate untuk ' + drafts.length + ' buyer' + modeNote, '');
+  SpreadsheetApp.getUi().alert('Draft Email Subject & Body selesai untuk ' + drafts.length + ' baris' + modeNote + '.');
+}
+
+function generateClaudePersonalizedEmail_(buyer, cfg, hasAttachment) {
+  const attText = hasAttachment
+    ? 'Mention that our Company Profile and Product Catalog PDFs are attached.'
+    : 'Offer to send our specification sheet and price indication upon reply.';
+
+  const prompt = [
+    'Write a concise, direct B2B cold outreach email in English.',
+    'Sender Company: ' + cfg.companyName + ' (' + cfg.companyTagline + ')',
+    'Sender Name & Title: ' + (cfg.senderName || cfg.companyName) + ', ' + cfg.senderTitle,
+    'Products Offered: ' + cfg.targetCommodities,
+    'Target Buyer: ' + buyer.companyName + ' (Region: ' + buyer.region + ', Role/PIC: ' + (buyer.picRole || 'Purchasing Team') + ')',
+    'Buyer Known Commodities: ' + buyer.commodities,
+    'Buyer Known Suppliers: ' + buyer.existingSuppliers,
+    buyer.productSample ? ('Customs Product Sample: ' + buyer.productSample) : '',
+    'Attachment instruction: ' + attText,
+    'Rules: Under 140 words. No buzzwords, no exclamation marks, no em-dash characters, no fluff. Return ONLY valid JSON with keys "subject" and "body".'
+  ].filter(Boolean).join('\n');
+
+  try {
+    const resp = UrlFetchApp.fetch('https://api.anthropic.com/v1/messages', {
+      method: 'post',
+      headers: {
+        'x-api-key': cfg.claudeApiKey,
+        'anthropic-version': '2023-06-01',
+        'content-type': 'application/json'
+      },
+      payload: JSON.stringify({
+        model: cfg.claudeModel || 'claude-3-5-haiku-latest',
+        max_tokens: 450,
+        messages: [{ role: 'user', content: prompt }]
+      }),
+      muteHttpExceptions: true
+    });
+
+    if (resp.getResponseCode() !== 200) {
+      logEvent_('WARN', 'ClaudeAPI', 'HTTP ' + resp.getResponseCode() + ', fallback ke template.', resp.getContentText().slice(0, 200));
+      return null;
+    }
+
+    const data = JSON.parse(resp.getContentText() || '{}');
+    const text = data.content && data.content[0] ? String(data.content[0].text || '') : '';
+    const jsonMatch = text.match(/\{[\s\S]*\}/);
+    if (!jsonMatch) return null;
+
+    const parsed = JSON.parse(jsonMatch[0]);
+    if (parsed.subject && parsed.body) {
+      return {
+        subject: String(parsed.subject).replace(/\u2014/g, '-').trim(),
+        body: String(parsed.body).replace(/\u2014/g, '-').trim()
+      };
+    }
+    return null;
+  } catch (err) {
+    logEvent_('WARN', 'ClaudeAPI', 'Exception, fallback ke template', err.message);
+    return null;
+  }
 }
 
 function sendTestEmail() {

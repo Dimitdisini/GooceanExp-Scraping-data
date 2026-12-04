@@ -91,7 +91,9 @@ function getControlConfig_() {
     autoBlastEnabled: String(map['Auto Blast Enabled']).toUpperCase() === 'TRUE',
     autoScrapeResume: String(map['Auto Scrape/Enrich Resume']).toUpperCase() === 'TRUE',
     subjectTemplate: String(map['Email Subject Template'] || 'Supply Inquiry: {{commodities}} from {{sender_company}}').trim(),
-    bodyTemplate: String(map['Email Body Template'] || getDefaultEmailBodyTemplate_()).trim()
+    bodyTemplate: String(map['Email Body Template'] || getDefaultEmailBodyTemplate_()).trim(),
+    claudeApiKey: String(map['Claude API Key (Optional)'] || '').trim(),
+    claudeModel: String(map['Claude Model'] || 'claude-3-5-haiku-latest').trim()
   };
 }
 
