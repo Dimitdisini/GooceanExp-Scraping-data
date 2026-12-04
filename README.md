@@ -1,134 +1,84 @@
-# Gocean Export Intelligence Engine
+# B2B Buyer Scraping & Outreach Engine (Google Sheets Template)
 
-> Automated US Customs Manifest Harvester & Seafood Buyer Discovery Pipeline for Gocean (Indonesian Seafood Exporter & Trader).
-
-Engine otomasi intelijen perdagangan internasional untuk mengekstrak, memperkaya, dan memvalidasi kontak importir seafood aktif di Amerika Serikat yang secara rutin mengimpor udang beku (Vannamei/Black Tiger) dan gurita/cumi (Cephalopods) dari Indonesia.
+Template sistem intelijen buyer B2B yang berjalan langsung dari Google Sheets (Pure Google Apps Script, tanpa HTML dashboard), dilengkapi Python CLI sebagai offline fallback jika target sumber memblokir IP Google Cloud.
 
 ---
 
-## 1. Arsitektur Pipeline
+## 1. Arsitektur Template
 
-```mermaid
-flowchart LR
-    A["US Customs Manifests<br/>(Bill of Lading Sea Cargo)"] --> B["engine/manifest_harvester.py<br/>(Track Eksportir Top RI: BMI, BMS, dll)"]
-    B --> C["data/harvested_buyers.json<br/>(109 Importir Aktif + Volume FCL)"]
-    C --> D["engine/company_enricher.py<br/>(Domain Resolver & Web Crawler)"]
-    D --> E["engine/email_engine.py<br/>(DNS MX Check & Deliverability Scoring)"]
-    E --> F["exports/gocean_us_seafood_buyers.csv<br/>(Google Sheets & Cold Outreach Ready)"]
-```
+1. **Google Sheets + Pure Apps Script (`apps_script/`)**:
+   - `00_Config.gs`: Pembaca parameter dari tab `Control Panel`, aturan blacklist dari tab `Blacklist Rules`, dan audit logger.
+   - `01_SetupSheets.gs`: Generator otomatis 5 tab (`Control Panel`, `Scrape Targets`, `Buyers`, `Blacklist Rules`, `Logs`) lengkap dengan dropdown validasi.
+   - `02_ScraperAdapters.gs`: Adapter modular (`IMPORTYETI` dan `DIRECT_URL`) yang di-trigger langsung dari baris `PENDING` di tab `Scrape Targets`.
+   - `03_EnricherAndMx.gs`: Resolusi domain website, crawler halaman `/contact` & `/about`, serta verifikasi DNS MX Record via `dns.google` API.
+   - `04_QueueRunner.gs`: Batch Queue + Auto-Resume Trigger (maksimal 8 target scrape / 12 baris enrich per eksekusi) untuk menghindari batas timeout 6 menit Apps Script.
+   - `05_OutreachBlaster.gs`: Generator draft email berbasis placeholder dinamis dari `Control Panel`, Test Email, Dry Run, Daily Auto-Blast, dan lampiran PDF dari Google Drive.
+   - `99_Menu.gs`: Custom menu `B2B Outreach Engine` di toolbar Google Sheets.
 
-1. **Manifest Harvester (`engine/manifest_harvester.py`)**:
-   Mengekstrak data transaksi impor nyata (Consignee) dari manifest pabean laut AS (US Customs ACE Bill of Lading) berdasarkan riwayat pengiriman eksportir seafood raksasa Indonesia (PT Bumi Menara Internusa, PT Bahari Makmur Sejati, PT Sekar Bumi, PT CP Prima, dll). Menghasilkan data transaksi nyata, bukan direktori pasif.
-
-2. **Company Enricher (`engine/company_enricher.py`)**:
-   Menemukan domain website resmi perusahaan importir via DNS candidate permutation (`.com`, `seafood.com`, `fish.com`), mengekstrak alamat kantor/cold storage di AS, nomor telepon, dan melakukan crawling ke halaman `/contact`, `/about`, `/team` untuk menemukan email langsung.
-
-3. **Email Engine (`engine/email_engine.py`)**:
-   Memvalidasi server email tujuan via query DNS MX record (Google Workspace, Microsoft 365, Mimecast, Proofpoint, Barracuda). Memberikan skor kepercayaan (Confidence Score: 65% - 95%) dan mengklasifikasikan tipe kontak (Scraped Procurement, General Corporate, Synthesized Trade Pattern).
-
-4. **Exporter (`engine/exporter.py`)**:
-   Menghasilkan file CSV (`exports/gocean_us_seafood_buyers.csv`) dan JSON siap pakai untuk diimpor ke Google Sheets, CRM, atau platform cold email (Lemlist, Instantly, Smartlead).
+2. **Python CLI Fallback (`main.py` & `engine/`)**:
+   - Digunakan apabila `IMPORTYETI` mengembalikan status `BLOCKED_USE_CLI_FALLBACK` (HTTP 403 / Cloudflare block pada IP `UrlFetchApp`).
+   - Output CSV dari `python main.py export` memiliki 22 kolom yang identik 1:1 dengan struktur tab `Buyers` di Google Sheets.
 
 ---
 
-## 2. Struktur Direktori
+## 2. Cara Setup untuk Perusahaan Baru
 
-```text
-GooceanExp/
-├── config.py                 # Parameter target (HS Code, list eksportir RI, blacklist non-buyer)
-├── main.py                   # CLI runner utama
-├── requirements.txt          # Dependensi Python
-├── engine/
-│   ├── manifest_harvester.py # Harvester data manifest pabean laut AS
-│   ├── company_enricher.py   # Domain resolver & crawler kontak website
-│   ├── email_engine.py       # DNS MX record verifier & scoring engine
-│   └── exporter.py           # Generator CSV & JSON
-├── data/
-│   ├── harvested_buyers.json # Database mentah importir AS (109 perusahaan)
-│   └── enriched_buyers.json  # Database importir ter-enrich
-└── exports/
-    ├── gocean_us_seafood_buyers.csv  # Output final Google Sheets ready
-    └── gocean_us_seafood_buyers.json # Output format JSON
-```
+### A. Setup Google Sheets (Utama)
+1. Buat Google Spreadsheet baru.
+2. Buka **Extensions -> Apps Script**.
+3. Salin seluruh file `.gs` dan `appsscript.json` dari folder `apps_script/` ke project Apps Script (atau push menggunakan `clasp`).
+4. Simpan, lalu refresh Google Spreadsheet. Menu **B2B Outreach Engine** akan muncul di toolbar atas.
+5. Klik **B2B Outreach Engine -> 1. Setup Template Sheets (5 Tabs)**.
+6. Lengkapi tab **Control Panel**:
+   - `Company Name`, `Company Tagline / Value Prop`, `Target Commodities / Products`, `Target Regions`.
+   - `Sender Name`, `Sender Title`, `Reply-To Email`.
+   - Opsional: URL file PDF Google Drive untuk `Company Profile PDF` dan `Product Catalog PDF`.
+   - Sesuaikan `Email Subject Template` dan `Email Body Template` menggunakan placeholder: `{{company_name}}`, `{{region}}`, `{{commodities}}`, `{{existing_suppliers}}`, `{{sender_company}}`, `{{company_tagline}}`, `{{target_commodities}}`, `{{sender_name}}`, `{{sender_title}}`, `{{attachment_note}}`.
+7. Isi tab **Scrape Targets**:
+   - Pilih `Adapter Type` (`IMPORTYETI` atau `DIRECT_URL`), isi `Target Slug / URL`, lalu pastikan kolom `Status` bernilai `PENDING`.
+8. Sesuaikan tab **Blacklist Rules** jika ada keyword non-buyer spesifik industri Anda.
+9. Jalankan dari menu:
+   - **2. Run Scrape Queue (Pending Targets)**
+   - **3. Run Enrich & MX Check Queue**
+   - **4. Generate Email Drafts**
+   - **5. Send Test Email (To Myself)**
+   - **6. Preview Blast (Dry Run)**
+   - **7. Send Blast Now**
 
----
-
-## 3. Cara Penggunaan (CLI)
-
-### Setup Lingkungan
+### B. Setup Python CLI Fallback (Opsional)
+1. Salin `company_config.example.json` menjadi `company_config.json` dan sesuaikan isinya.
+2. Aktifkan virtual environment dan jalankan pipeline:
 
 ```bash
-# Menggunakan virtualenv yang sudah disiapkan
 source .venv/bin/activate
-
-# Atau install dependensi via pip/uv
-uv pip install -r requirements.txt
+python main.py run-all --limit 25
 ```
 
-### Perintah Operasional
-
-* **Jalankan Web Console & Dashboard Blasting Interaktif:**
-  ```bash
-  python main.py dashboard
-  # Otomatis membuka http://localhost:8765 di browser
-  ```
-
-* **Eksekusi Full Pipeline (End-to-End):**
-  ```bash
-  python main.py run-all --limit 25
-  ```
-
-* **Harvest Data Pabean Saja:**
-  ```bash
-  python main.py harvest
-  ```
-
-* **Enrichment Domain & Email (Batch):**
-  ```bash
-  # Enrich 15 buyer teratas
-  python main.py enrich --limit 15
-
-  # Enrich seluruh database
-  python main.py enrich
-  ```
-
-* **Generate File Export CSV & JSON:**
-  ```bash
-  python main.py export
-  ```
-
-* **Lihat Ringkasan Statistik Database:**
-  ```bash
-  python main.py summary
-  ```
+3. Import file hasil `exports/<company_slug>_buyers.csv` ke tab `Buyers` di Google Sheets.
 
 ---
 
-## 4. Struktur Kolom Export CSV
+## 3. Struktur Direktori
 
-File `exports/gocean_us_seafood_buyers.csv` memuat kolom terstandarisasi:
-
-| Nama Kolom | Keterangan |
-| :--- | :--- |
-| `Company Name` | Nama resmi importir / wholesaler seafood di AS |
-| `State` | Negara bagian lokasi kantor / cold storage (WA, CA, NJ, FL, dll) |
-| `Website` | Domain website korporat resmi yang terverifikasi |
-| `Corporate Phone` | Nomor telepon kantor pusat |
-| `Primary Contact Email` | Email kontak terverifikasi (procurement / inquiry) |
-| `Confidence Score` | Skor keyakinan deliverability (65% hingga 95%) |
-| `Contact Type` | Tipe kontak (Scraped Procurement, General, Trade Pattern) |
-| `MX Server Active` | Status server email aktif (Yes/No via DNS lookup) |
-| `12M Shipments (FCL)` | Jumlah kontainer FCL yang diimpor dalam 12 bulan terakhir |
-| `Total Historical Shipments` | Akumulasi kontainer FCL impor historis |
-| `Existing Indonesian Suppliers` | Eksportir Indonesia yang saat ini rutin mensuplai buyer tersebut |
-| `Target Commodities` | Komoditas seafood yang relevan (Udang Vannamei, Gurita, Cumi) |
-| `Product Sample in Customs` | Contoh deskripsi produk riil yang tercatat di manifest pabean AS |
-| `Outreach Status` | Status tindak lanjut (default: `Ready to Contact`) |
-
----
-
-## 5. Kepatuhan & Keamanan Data
-
-- **Sumber Data Legal:** Data bersumber dari data manifest kapal pabean publik US Customs and Border Protection (CBP) sesuai Freedom of Information Act (FOIA).
-- **Anti-Bounce & Deliverability:** Seluruh domain diverifikasi memiliki MX Record aktif sebelum email di-generate untuk mencegah resiko spam dan menjaga reputasi akun pengirim Gocean.
-- **Filtering Presisi:** Entitas perbankan (Bank of America, Wells Fargo), perusahaan logistik (Maersk, MSC, Kuehne + Nagel), dan forwarder otomatis difilter keluar dari database buyer.
+```text
+.
+├── apps_script/
+│   ├── appsscript.json
+│   ├── 00_Config.gs
+│   ├── 01_SetupSheets.gs
+│   ├── 02_ScraperAdapters.gs
+│   ├── 03_EnricherAndMx.gs
+│   ├── 04_QueueRunner.gs
+│   ├── 05_OutreachBlaster.gs
+│   └── 99_Menu.gs
+├── engine/
+│   ├── company_enricher.py
+│   ├── email_blaster.py
+│   ├── email_engine.py
+│   ├── exporter.py
+│   └── manifest_harvester.py
+├── company_config.example.json
+├── config.py
+├── main.py
+└── requirements.txt
+```

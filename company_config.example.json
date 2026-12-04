@@ -1,0 +1,30 @@
+{
+  "company_name": "PT Contoh Perusahaan Nusantara",
+  "company_slug": "contoh_perusahaan",
+  "sender_name": "Nama Pengirim",
+  "sender_title": "Director",
+  "sender_email": "sales@contohperusahaan.com",
+  "default_commodities": "Coffee Beans, Cocoa, Spices",
+  "exporters": [
+    {
+      "slug": "contoh-slug-eksportir",
+      "name": "PT Contoh Eksportir Kompetitor",
+      "primary_commodities": ["Coffee Beans", "Spices"]
+    }
+  ],
+  "commodities": {
+    "090111": "Green Coffee Beans",
+    "090411": "Black Pepper"
+  },
+  "non_buyer_keywords": [
+    "bank of america",
+    "wells fargo",
+    "maersk",
+    "msc",
+    "dhl",
+    "freight",
+    "logistics",
+    "forwarding",
+    "customs broker"
+  ]
+}
